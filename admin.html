@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Admin · Erbario</title>
+    <style>
+      :root { color-scheme: light; font-family: Arial, sans-serif; color: #26372a; background: #f5f3ea; }
+      body { max-width: 620px; margin: 48px auto; padding: 0 20px; }
+      h1 { font-family: Georgia, serif; font-weight: 500; }
+      form { display: grid; gap: 18px; padding: 24px; border: 1px solid #d8d8ca; background: #fff; }
+      label { display: grid; gap: 7px; font-size: 13px; font-weight: 600; }
+      input { box-sizing: border-box; width: 100%; padding: 11px; border: 1px solid #c9cdbf; font: inherit; }
+      button { padding: 11px 15px; border: 0; background: #304839; color: #fff; font: inherit; cursor: pointer; }
+      button:disabled { opacity: .5; cursor: not-allowed; }
+      #suggestions { display: grid; gap: 6px; }
+      #suggestions button { background: #edf0e9; color: #26372a; text-align: left; }
+      #status, #selected-key { min-height: 1.3em; margin: 0; color: #596454; font-size: 13px; }
+      .hint { margin: 0; color: #6b7468; font-size: 12px; }
+      a { color: #304839; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p><a href="/">← Torna al catalogo</a></p>
+      <h1>Aggiungi una pianta</h1>
+      <form id="plant-form">
+        <label for="scientific-name">Nome scientifico
+          <input id="scientific-name" name="scientificName" type="text" autocomplete="off" required aria-controls="suggestions">
+        </label>
+        <div id="suggestions" role="listbox" aria-label="Suggerimenti GBIF"></div>
+        <p id="selected-key" aria-live="polite"></p>
+        <label for="admin-password">Password admin
+          <input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+        </label>
+        <p class="hint">La password viene inviata solo al backend e non viene salvata.</p>
+        <button id="submit-button" type="submit" disabled>Aggiungi</button>
+        <p id="status" role="status" aria-live="polite"></p>
+      </form>
+    </main>
+    <script>
+      const form = document.querySelector("#plant-form");
+      const nameInput = document.querySelector("#scientific-name");
+      const suggestions = document.querySelector("#suggestions");
+      const keyLabel = document.querySelector("#selected-key");
+      const passwordInput = document.querySelector("#admin-password");
+      const submitButton = document.querySelector("#submit-button");
+      const status = document.querySelector("#status");
+      let selectedTaxon = null;
+      let suggestionItems = [];
+      let debounceTimer;
+      let suggestionController;
+
+      function clearSelection() {
+        selectedTaxon = null;
+        keyLabel.textContent = "";
+        submitButton.disabled = true;
+      }
+
+      function selectSuggestion(item) {
+        const canonicalName = item.canonicalName || item.scientificName || item.name;
+        if (!canonicalName || !Number.isSafeInteger(Number(item.key)) || Number(item.key) <= 0) return;
+        selectedTaxon = {
+          canonicalName,
+          scientificName: item.scientificName || canonicalName,
+          usageKey: Number(item.key),
+          rank: item.rank || "",
+        };
+        nameInput.value = canonicalName;
+        keyLabel.textContent = `GBIF usageKey: ${selectedTaxon.usageKey}${selectedTaxon.rank ? ` · ${selectedTaxon.rank}` : ""}`;
+        suggestions.replaceChildren();
+        status.textContent = "";
+        submitButton.disabled = !passwordInput.value;
+      }
+
+      async function loadSuggestions(query) {
+        if (suggestionController) suggestionController.abort();
+        suggestionController = new AbortController();
+        const url = new URL("https://api.gbif.org/v1/species/suggest");
+        url.searchParams.set("q", query);
+        status.textContent = "Ricerca su GBIF…";
+        try {
+          const response = await fetch(url, { signal: suggestionController.signal });
+          if (!response.ok) throw new Error(`GBIF ha risposto HTTP ${response.status}.`);
+          const results = await response.json();
+          suggestionItems = Array.isArray(results) ? results.slice(0, 10) : [];
+          suggestions.replaceChildren();
+          suggestionItems.forEach((item) => {
+            const button = document.createElement("button");
+            button.type = "button";
+            button.setAttribute("role", "option");
+            const label = item.canonicalName || item.scientificName || item.name || "Nome senza etichetta";
+            button.textContent = `${label} · ${item.rank || "rank non indicato"} · usageKey ${item.key}`;
+            button.addEventListener("click", () => selectSuggestion(item));
+            suggestions.append(button);
+          });
+          status.textContent = suggestionItems.length ? "Seleziona un suggerimento per continuare." : "Nessun suggerimento GBIF.";
+        } catch (error) {
+          if (error.name === "AbortError") return;
+          status.textContent = `Suggerimenti non disponibili: ${error.message}`;
+        }
+      }
+
+      nameInput.addEventListener("input", () => {
+        clearSelection();
+        suggestions.replaceChildren();
+        clearTimeout(debounceTimer);
+        const query = nameInput.value.trim();
+        if (query.length < 2) {
+          status.textContent = "Inserisci almeno due caratteri.";
+          return;
+        }
+        debounceTimer = setTimeout(() => loadSuggestions(query), 250);
+      });
+
+      passwordInput.addEventListener("input", () => {
+        submitButton.disabled = !selectedTaxon || !passwordInput.value;
+      });
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        if (!selectedTaxon || !passwordInput.value) return;
+        submitButton.disabled = true;
+        status.textContent = "Salvataggio…";
+        try {
+          const response = await fetch("/api/admin/plants", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "Authorization": `Bearer ${passwordInput.value}`,
+            },
+            body: JSON.stringify({
+              display_name: selectedTaxon.canonicalName,
+              gbif: selectedTaxon,
+            }),
+          });
+          const result = await response.json();
+          if (!response.ok) throw new Error(result.error || `HTTP ${response.status}`);
+          status.textContent = `Pianta aggiunta: ${result.plant.display_name} (usageKey ${result.plant.gbif.usageKey}).`;
+          passwordInput.value = "";
+        } catch (error) {
+          status.textContent = `Salvataggio non riuscito: ${error.message}`;
+        } finally {
+          submitButton.disabled = !selectedTaxon || !passwordInput.value;
+        }
+      });
+    </script>
+  </body>
+</html>

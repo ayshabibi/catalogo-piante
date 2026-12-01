@@ -1,0 +1,169 @@
+{
+  "fetchedAt": "2026-11-30T14:22:28.308Z",
+  "lat": 45.46,
+  "lon": 9.19,
+  "name": "Milano",
+  "source": "SoilGrids (ISRIC)",
+  "raw": {
+    "type": "Feature",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        9.19,
+        45.46
+      ]
+    },
+    "properties": {
+      "layers": [
+        {
+          "name": "phh2o",
+          "unit_measure": {
+            "d_factor": 10,
+            "mapped_units": "pH*10",
+            "target_units": "-",
+            "uncertainty_unit": ""
+          },
+          "depths": [
+            {
+              "range": {
+                "top_depth": 0,
+                "bottom_depth": 5,
+                "unit_depth": "cm"
+              },
+              "label": "0-5cm",
+              "values": {
+                "mean": null
+              }
+            }
+          ]
+        },
+        {
+          "name": "clay",
+          "unit_measure": {
+            "d_factor": 10,
+            "mapped_units": "g/kg",
+            "target_units": "%",
+            "uncertainty_unit": ""
+          },
+          "depths": [
+            {
+              "range": {
+                "top_depth": 0,
+                "bottom_depth": 5,
+                "unit_depth": "cm"
+              },
+              "label": "0-5cm",
+              "values": {
+                "mean": null
+              }
+            }
+          ]
+        },
+        {
+          "name": "sand",
+          "unit_measure": {
+            "d_factor": 10,
+            "mapped_units": "g/kg",
+            "target_units": "%",
+            "uncertainty_unit": ""
+          },
+          "depths": [
+            {
+              "range": {
+                "top_depth": 0,
+                "bottom_depth": 5,
+                "unit_depth": "cm"
+              },
+              "label": "0-5cm",
+              "values": {
+                "mean": null
+              }
+            }
+          ]
+        },
+        {
+          "name": "soc",
+          "unit_measure": {
+            "d_factor": 10,
+            "mapped_units": "dg/kg",
+            "target_units": "g/kg",
+            "uncertainty_unit": ""
+          },
+          "depths": [
+            {
+              "range": {
+                "top_depth": 0,
+                "bottom_depth": 5,
+                "unit_depth": "cm"
+              },
+              "label": "0-5cm",
+              "values": {
+                "mean": null
+              }
+            }
+          ]
+        },
+        {
+          "name": "cec",
+          "unit_measure": {
+            "d_factor": 10,
+            "mapped_units": "mmol(c)/kg",
+            "target_units": "cmol(c)/kg",
+            "uncertainty_unit": ""
+          },
+          "depths": [
+            {
+              "range": {
+                "top_depth": 0,
+                "bottom_depth": 5,
+                "unit_depth": "cm"
+              },
+              "label": "0-5cm",
+              "values": {
+                "mean": null
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "requests": [
+    {
+      "property": "phh2o",
+      "url": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=9.19&lat=45.46&property=phh2o&depth=0-5cm&value=mean",
+      "status": 200,
+      "requestSucceeded": true,
+      "available": false
+    },
+    {
+      "property": "clay",
+      "url": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=9.19&lat=45.46&property=clay&depth=0-5cm&value=mean",
+      "status": 200,
+      "requestSucceeded": true,
+      "available": false
+    },
+    {
+      "property": "sand",
+      "url": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=9.19&lat=45.46&property=sand&depth=0-5cm&value=mean",
+      "status": 200,
+      "requestSucceeded": true,
+      "available": false
+    },
+    {
+      "property": "soc",
+      "url": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=9.19&lat=45.46&property=soc&depth=0-5cm&value=mean",
+      "status": 200,
+      "requestSucceeded": true,
+      "available": false
+    },
+    {
+      "property": "cec",
+      "url": "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=9.19&lat=45.46&property=cec&depth=0-5cm&value=mean",
+      "status": 200,
+      "requestSucceeded": true,
+      "available": false
+    }
+  ],
+  "errors": []
+}

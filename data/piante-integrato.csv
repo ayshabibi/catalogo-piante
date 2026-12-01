@@ -1,0 +1,36 @@
+﻿nome_pianta;categoria;pagina;nome_latino;gbif_canonicalName;gbif_family;gbif_usageKey;gbif_image_url;gbif_image_license;gbif_image_rightsHolder
+MENTHA;Aromatiche;1;Mentha spicata;Mentha spicata;Lamiaceae;2927175;;;
+PELARGONIUM CITRIODORUM;Aromatiche;2;Pelargonium citrosum;Pelargonium citrosum;Geraniaceae;3827432;;;
+PELARGONIUM HORT. RAULA;Aromatiche;2;Pelargonium hortorum;Pelargonium hortorum;Geraniaceae;2891604;;;
+PELARGONIUM ROYAL OAK;Aromatiche;2;Pelargonium;Pelargonium;Geraniaceae;9348640;;;
+Iris;Bulbi;2;Iris germanica;Iris germanica;Iridaceae;5298069;;;
+Iris acquatica;Bulbi;2;Iris pseudacorus;Iris pseudacorus;Iridaceae;5298231;https://images.naturalis.nl/original/237762.jpg;CC BY;Dick Belgers
+Lantana camara;Arbusti e fioriture;2;Lantana camara;Lantana camara;Verbenaceae;2925303;https://images.naturalis.nl/original/csr%2FLantanacamara_CarelDeHaseth_RoiDomi_12-03-2015.jpg;CC BY-NC;Carel de Haseth
+Lantana sellowiana;Arbusti e fioriture;2;Lantana montevidensis;Lantana montevidensis;Verbenaceae;2925314;;;
+Lantana sellowiana lutea;Arbusti e fioriture;2;Lantana montevidensis;Lantana montevidensis;Verbenaceae;2925314;;;
+Aster;Arbusti e fioriture;3;Aster amellus;Aster amellus;Asteraceae;8133114;https://arpha.pensoft.net//showfigure.php?filename=big_640524.jpg;http://creativecommons.org/licenses/by/4.0/;Doumas P, Goula K, Constantinidis T
+Aster Marittima;Arbusti e fioriture;3;Erigeron glaucus;Erigeron glaucus;Asteraceae;3146888;;;
+Trachelospermum jasminoides;Arbusti e fioriture;3;Trachelospermum jasminoides;Trachelospermum jasminoides;Apocynaceae;3169713;;;
+Pistacia lentiscus;Arbusti e fioriture;3;Pistacia lentiscus;Pistacia lentiscus;Anacardiaceae;3190583;;;
+Ligustro;Arbusti e fioriture;3;Ligustrum vulgare;Ligustrum vulgare;Oleaceae;3172300;https://images.naturalis.nl/original/185300.jpg;CC BY-NC-ND;Hans Jonkman
+Alloro - Laurus nobilis;Arbusti e fioriture;3;Alloro - Laurus nobilis;;;;;;
+Arbutus unedo;Arbusti e fioriture;3;Arbutus unedo;Arbutus unedo;Ericaceae;2882803;https://zenodo.org/record/8293014/files/figure.png;;
+ALTHAEA PALLIDA;Arbusti e fioriture;3;Alcea rosea;Alcea rosea;Malvaceae;5406789;https://images.naturalis.nl/original/114268_stokroos.jpg;CC BY-NC;Wijnand van Buuren
+ALTHEA OFFICINALIS;Arbusti e fioriture;3;Althaea officinalis;Althaea officinalis;Malvaceae;3152520;https://images.naturalis.nl/original/153016_mcr_9714.jpg;CC BY-NC;Wijnand van Buuren
+Bougainvillea purple;Arbusti e fioriture;3;Bougainvillea purple;;;;;;
+Lonicera caprifolium;Arbusti e fioriture;3;Lonicera caprifolium;Lonicera caprifolium;Caprifoliaceae;5334227;;;
+LUPINUS **;Arbusti e fioriture;3;Lupinus;Lupinus;Fabaceae;2963774;;;
+Calicanto - Chimonanthus praecox (L.);Alberelli;4;Chimonanthus praecox;Chimonanthus praecox;Calycanthaceae;7275851;;;
+CALLISTEMON;Alberelli;4;Callistemon citrinus;Callistemon citrinus;Myrtaceae;3173413;;;
+Nandina Domestica;Alberelli;4;Nandina domestica;Nandina domestica;Berberidaceae;5371712;;;
+Ammophila Arenaria;Graminacee e struttura;4;Ammophila arenaria;Ammophila arenaria;Poaceae;5289845;;;
+PANICUM;Graminacee e struttura;4;Panicum virgatum;Panicum virgatum;Poaceae;2705081;https://images.naturalis.nl/original/127330_gierst_1.jpg;CC BY-NC;Wijnand van Buuren
+Washingtonia robusta;Graminacee e struttura;4;Washingtonia robusta;Washingtonia robusta;Arecaceae;5294595;;;
+Chamaerops humilis;Graminacee e struttura;4;Chamaerops humilis;Chamaerops humilis;Arecaceae;2736625;;;
+Agave montana;Graminacee e struttura;4;Agave montana;Agave montana;Asparagaceae;2766431;;;
+Caltha palustris;Zone umide;4;Caltha palustris;Caltha palustris;Ranunculaceae;5371685;https://images.naturalis.nl/original/181480.jpg;CC BY-NC-ND;Hans Jonkman
+Adiantum Pedatum;Zone umide;4;Adiantum pedatum;Adiantum pedatum;Pteridaceae;2651832;;;
+Petasites Officinalis- farfaccio maggiore;Zone umide;4;Petasites hybridus;Petasites hybridus;Asteraceae;9490132;https://images.naturalis.nl/original/237842.jpg;CC BY;Dick Belgers
+Juncus ensifolius;Zone umide;4;Juncus ensifolius;Juncus ensifolius;Juncaceae;2701612;;;
+Salix babylonica;Zone umide;4;Salix babylonica;Salix babylonica;Salicaceae;5372639;https://images.naturalis.nl/original/109725_treurwilg_dsc_9318.jpg;CC BY-NC;Wijnand van Buuren
+juniperus horizontalis;Karesansui;4;Juniperus horizontalis;Juniperus horizontalis;Cupressaceae;2684410;;;

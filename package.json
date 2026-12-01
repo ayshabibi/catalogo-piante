@@ -1,0 +1,13 @@
+{
+  "name": "catalogo-piante",
+  "version": "1.0.0",
+  "description": "Catalogo piante con adattabilità climatica e pedologica",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+

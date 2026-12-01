@@ -1,0 +1,7 @@
+node_modules/
+.env
+.DS_Store
+__pycache__/
+*.pyc
+LEGENDA FOTO PIANTE.pdf
+catalogo piante 01.pdf

@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f3ea">
+    <meta name="description" content="Un catalogo interattivo delle piante selezionate per un giardino mediterraneo.">
+    <title>Erbario — Catalogo di piante</title>
+    <link rel="stylesheet" href="styles.css?v=wind-soil-cascade-v1">
+    <script src="https://unpkg.com/colorthief@3/dist/umd/color-thief.global.js" defer></script>
+    <script src="app.js?v=wind-soil-cascade-v1" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="Erbario, pagina iniziale">
+        <span class="wordmark-icon" aria-hidden="true">✳</span>
+        <span>erbario<span class="wordmark-period">.</span></span>
+      </a>
+      <nav class="header-links" aria-label="Navigazione principale">
+        <a href="#catalogo">Il catalogo</a>
+        <a href="#foto">Archivio foto</a>
+        <a href="#fonti">Fonti</a>
+      </nav>
+      <a class="header-cta" href="#catalogo">Esplora le piante <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> Un giardino, tante storie</p>
+          <h1 id="hero-title">La bellezza<br>ha <em>radici</em>.</h1>
+          <p class="hero-description">Un erbario digitale per esplorare le piante di un giardino mediterraneo: cerca, scopri e crea la tua lista.</p>
+          <div class="hero-actions">
+            <a class="hero-link" href="#catalogo">Scopri il catalogo <span aria-hidden="true">↓</span></a>
+            <a class="hero-gallery-link" href="#foto"><span id="hero-photo-count">524</span> foto nell'archivio <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div>
+          <svg class="hero-stems" viewBox="0 0 560 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M288 460C289 357 270 263 216 155M288 460C305 341 344 261 395 137M288 460C253 355 185 292 122 236M289 460C324 372 409 327 473 294" stroke="#304839" stroke-width="3"/>
+            <path d="M216 155C163 146 136 119 130 79C176 83 205 106 216 155ZM245 219C194 220 160 202 142 165C188 155 223 174 245 219ZM266 281C216 292 177 280 152 249C193 227 234 240 266 281ZM299 329C336 284 373 269 414 279C395 323 359 342 299 329ZM326 267C364 228 403 217 442 231C419 271 382 287 326 267ZM356 204C394 166 432 155 469 170C445 209 410 223 356 204ZM281 383C238 347 222 308 237 269C275 297 290 333 281 383ZM288 371C333 334 372 322 410 340C378 377 339 389 288 371Z" fill="#758B68" stroke="#304839" stroke-width="2"/>
+            <path d="M130 79C162 101 190 125 216 155M142 165C183 180 216 198 245 219M152 249C195 259 231 270 266 281M414 279C371 293 334 311 299 329M442 231C400 244 363 256 326 267M469 170C427 183 391 193 356 204M237 269C258 304 273 342 281 383M410 340C368 349 326 361 288 371" stroke="#304839" stroke-width="1.5"/>
+            <path d="M289 460C278 417 277 397 281 383" stroke="#C46A46" stroke-width="3"/>
+          </svg>
+          <div class="hero-caption"><span>01 — 07</span><span>Giardino mediterraneo</span></div>
+          <span class="hero-stamp">coltiva<br>la curiosità</span>
+        </div>
+        <div class="hero-bottom">
+          <span>Un piccolo atlante botanico</span>
+          <span class="scroll-note"><span class="scroll-line"></span> Continua a esplorare</span>
+        </div>
+      </section>
+
+      <section class="catalog-section" id="catalogo" aria-labelledby="catalog-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">L'archivio verde</p>
+            <h2 id="catalog-title">Piante da <em>incontrare</em></h2>
+          </div>
+          <p class="section-intro">Una selezione dal progetto del giardino, raccolta in un unico posto.</p>
+        </div>
+
+        <div class="catalog-toolbar">
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true"></span>
+            <span class="sr-only">Cerca nel catalogo</span>
+            <input id="search" type="search" placeholder="Cerca una pianta..." autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <button class="favorites-toggle" id="favorites-toggle" type="button" aria-pressed="false">
+            <span aria-hidden="true">♡</span> Solo preferite <span class="favorite-count" id="favorite-count">0</span>
+          </button>
+          <button class="selection-open-button" id="selection-open" type="button">
+            <span aria-hidden="true">☷</span> La mia lista <span class="selection-count" id="selection-count">0</span>
+          </button>
+        </div>
+
+        <div class="filter-row" id="filters" role="group" aria-label="Filtra per sezione"></div>
+        <div class="results-bar">
+          <p id="results-count" aria-live="polite"></p>
+          <span class="results-note">Tocca una foto o il simbolo + per aggiungere una pianta</span>
+        </div>
+        <div class="plant-grid" id="plant-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-icon" aria-hidden="true">⌕</span>
+          <h3>Nessuna pianta trovata</h3>
+          <p>Prova con un altro nome o modifica i filtri.</p>
+          <button class="text-button" id="reset-filters" type="button">Azzera i filtri</button>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="foto" aria-labelledby="gallery-title">
+        <div class="section-heading gallery-heading">
+          <div>
+            <p class="eyebrow">Archivio fotografico</p>
+            <h2 id="gallery-title">Tutte le <em>foto</em></h2>
+          </div>
+          <p class="section-intro" id="gallery-summary">Caricamento dell'archivio fotografico...</p>
+        </div>
+
+        <div class="gallery-toolbar">
+          <label class="search-box gallery-search">
+            <span class="search-icon" aria-hidden="true"></span>
+            <span class="sr-only">Cerca nelle foto</span>
+            <input id="gallery-search" type="search" placeholder="Cerca per nome file o pianta..." autocomplete="off">
+          </label>
+          <div class="gallery-filters" role="group" aria-label="Filtra foto">
+            <button class="filter-chip gallery-filter" type="button" data-gallery-filter="tutte" aria-pressed="true">Tutte</button>
+            <button class="filter-chip gallery-filter" type="button" data-gallery-filter="associate" aria-pressed="false">Associate</button>
+            <button class="filter-chip gallery-filter" type="button" data-gallery-filter="disponibili" aria-pressed="false">Disponibili</button>
+          </div>
+        </div>
+
+        <p class="gallery-results" id="gallery-results" aria-live="polite"></p>
+        <div class="photo-grid" id="photo-grid"></div>
+        <div class="empty-state" id="gallery-empty" hidden>
+          <span class="empty-icon" aria-hidden="true">⌕</span>
+          <h3>Nessuna foto trovata</h3>
+          <p>Prova con un altro nome o modifica i filtri.</p>
+        </div>
+      </section>
+
+      <section class="source-section" id="fonti" aria-labelledby="source-title">
+        <div class="source-mark" aria-hidden="true">✳</div>
+        <div class="source-copy">
+          <p class="eyebrow">Dalle carte al giardino</p>
+          <h2 id="source-title">Ogni pianta parte<br>da una <em>buona idea</em>.</h2>
+          <p>Le specie e le sezioni sono state trascritte dal progetto del giardino. Le fotografie riconoscibili sono collegate alle schede; quando la cultivar non è verificabile, i dati descrivono la specie botanica associata.</p>
+          <p class="source-license">Dati botanici: tassonomia da <strong>GBIF</strong> (<a href="https://www.gbif.org" target="_blank" rel="noopener">Global Biodiversity Information Facility ↗</a>, CC BY 4.0) e dati di coltivazione da <strong>PFAF</strong> (Plants For A Future, database fornito per uso personale). Le valutazioni PFAF sono informative e non costituiscono indicazioni per consumo o uso medicinale. La palette è generata localmente dalle foto del catalogo e non proviene da un database esterno.</p>
+        </div>
+        <div class="source-number" aria-hidden="true">01</div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#"><span class="wordmark-icon" aria-hidden="true">✳</span><span>erbario<span class="wordmark-period">.</span></span></a>
+      <span>Un catalogo da coltivare, una pianta alla volta.</span>
+      <a href="#catalogo">Torna all'inizio ↑</a>
+    </footer>
+
+    <dialog class="plant-dialog" id="plant-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Chiudi dettagli">×</button>
+      <div class="dialog-art" aria-hidden="true">
+        <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M90 174C90 126 80 82 57 34M91 174C101 120 118 79 143 37M90 174C73 128 47 104 22 86M92 174C115 136 140 119 165 111" stroke="#304839" stroke-width="2"/>
+          <path d="M57 34C34 31 22 20 20 4C40 6 53 16 57 34ZM72 69C50 69 36 61 29 45C49 40 64 49 72 69ZM80 102C59 107 42 102 32 89C49 80 66 86 80 102ZM102 119C119 101 135 97 151 102C140 121 124 127 102 119ZM116 89C133 72 149 68 164 75C153 92 137 98 116 89ZM91 135C73 120 67 104 73 88C90 100 96 115 91 135Z" fill="#758B68" stroke="#304839" stroke-width="1.3"/>
+          <path d="M20 4C34 14 46 23 57 34M29 45C47 52 60 60 72 69M32 89C49 94 65 98 80 102M151 102C134 107 118 113 102 119M164 75C147 81 132 85 116 89M73 88C82 104 89 119 91 135" stroke="#304839" stroke-width="1"/>
+        </svg>
+      </div>
+      <p class="eyebrow" id="dialog-category"></p>
+      <h2 id="dialog-title"></h2>
+      <p class="dialog-source" id="dialog-source"></p>
+      <p class="dialog-note" id="dialog-note"></p>
+      <div id="dialog-botanical"></div>
+    </dialog>
+
+    <dialog class="selection-dialog" id="selection-dialog" aria-labelledby="selection-title">
+      <button class="dialog-close selection-dialog-close" type="button" aria-label="Chiudi la lista">×</button>
+      <p class="eyebrow">Il tuo erbario</p>
+      <h2 id="selection-title">La mia <em>lista</em></h2>
+      <p class="selection-summary" id="selection-summary"></p>
+      <button class="custom-add-toggle" id="custom-plant-toggle" type="button" aria-expanded="false">Aggiungi pianta personale</button>
+      <div id="custom-plant-form-container"></div>
+      <ul class="selection-items" id="selection-items"></ul>
+      <section class="palette-section palette-garden" id="garden-palette" aria-labelledby="garden-palette-title" hidden>
+        <h3 class="palette-title" id="garden-palette-title">Palette del giardino</h3>
+        <p class="palette-status">Seleziona almeno una pianta per generare la palette.</p>
+      </section>
+      <div class="selection-empty" id="selection-empty">
+        <p>La lista è vuota. Aggiungi le piante con il simbolo + o toccando la loro foto nel catalogo.</p>
+      </div>
+      <div class="selection-actions" id="selection-actions">
+        <button class="selection-action selection-clear" id="selection-clear" type="button">Svuota lista</button>
+        <button class="selection-action" id="selection-print" type="button">Stampa / Salva PDF</button>
+        <button class="selection-action selection-download" id="selection-download" type="button">Scarica CSV</button>
+      </div>
+      <section class="selection-print-report" id="selection-print-report" aria-label="Lista stampabile delle piante selezionate" hidden></section>
+    </dialog>
+
+    <dialog class="photo-dialog" id="photo-dialog" aria-labelledby="photo-dialog-title">
+      <button class="dialog-close photo-dialog-close" type="button" aria-label="Chiudi foto">×</button>
+      <img id="photo-dialog-image" alt="">
+      <div class="photo-dialog-caption">
+        <p class="eyebrow" id="photo-dialog-status"></p>
+        <h2 id="photo-dialog-title"></h2>
+      </div>
+    </dialog>
+  </body>
+</html>

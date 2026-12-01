@@ -1,0 +1,345 @@
+nome_pianta;categoria;pagina;foto;punteggio;stato
+rosmarinus lavandulaceus capri;Aromatiche;1;rosmarinus lavandulaceus capri.png;100;matched
+Rosmarino officinale prostrato;Aromatiche;1;rosmarinus officinale prostratus.png;95;matched
+rosmarinus offic. majorcan pink;Aromatiche;1;rosmarinus offic majorcan pink 2.png;100;matched
+Salvia argentea;Aromatiche;1;SALVIA ARGENTEA.png;100;matched
+Salvia icterina;Aromatiche;1;salvia icterina.png;100;matched
+Salvia comune tricolor;Aromatiche;1;Salvia-officinalis-Tricolor.png;90;matched
+Origanum vulgare;Aromatiche;1;Origanum Vulgare.png;100;matched
+Origanum majorana;Aromatiche;1;Origanum majorana.png;100;matched
+Origanum Rosenkuppel;Aromatiche;1;Origanum Rosenkuppel.png;100;matched
+Origanum virens;Aromatiche;1;Origanum virens.png;100;matched
+origanum dictamnus;Aromatiche;1;origanum dictamnus.png;100;matched
+Thymus vulgaris;Aromatiche;1;thymus vulgaris.png;100;matched
+Thymus serpyllum;Aromatiche;1;timo serpillo.png;95;matched
+Helichrysum italicum;Aromatiche;1;helichrysum italicum.png;100;matched
+Helichrysum silver moon;Aromatiche;1;Helichrysum Silver moon.png;100;matched
+Perovskia atriplicifolia;Aromatiche;1;perovskia atriplicifolia.png;100;matched
+Santolina chamaecyparissus;Aromatiche;1;Santolina chamaecyparissus.png;100;matched
+santolina etrusca;Aromatiche;1;santolina etrusca 01.png;100;matched
+santolina africana;Arbusti e fioriture;1;santolina africana.png;100;matched
+artemisia absinthium;Aromatiche;1;artemisia absinthium.png;100;matched
+capparis spinosa;Aromatiche;1;Capparis spinosa.png;100;matched
+Aloe vera;Aromatiche;1;Aloe vera.png;100;matched
+Lippia citrodora (CITRONELLA, VERBENA);Aromatiche;1;lippia citrodora.png;80;matched
+melissa officinale;Aromatiche;1;Melissa officinalis.png;95;matched
+MENTHA;Aromatiche;1;;0;missing
+Phlomis fructicosa;Aromatiche;1;phlomis fruticosa.png;95;matched
+Phlomis russeliana;Aromatiche;1;;0;missing
+phlomis purpurea;Aromatiche;1;phlomis purpurea.png;100;matched
+stachys lanata o byzantina;Aromatiche;2;stachys lanata o byzantina.png;100;matched
+PELARGONIUM CITRIODORUM;Aromatiche;2;;0;missing
+PELARGONIUM HORT. RAULA;Aromatiche;2;;0;missing
+PELARGONIUM ROYAL OAK;Aromatiche;2;;0;missing
+Agapanthus pitchoune white;Bulbi;2;agapanthus pitchoune white.png;100;matched
+Agapanthus viola;Bulbi;2;agapanthus africanus.png;80;matched
+Agapanthus hybrid Bucaneer;Bulbi;2;Agapanthus hybrid Bucaneer.png;100;matched
+Iris;Bulbi;2;;0;missing
+Iris acquatica;Bulbi;2;;0;missing
+CISTUS hybridus (C. corbariensis);Arbusti e fioriture;2;cistus hybridus c corbariensis 2.png;100;matched
+Cistus ALBIDUS;Arbusti e fioriture;2;cistus albidus.png;100;matched
+Cistus SALVIIFOLIUS;Arbusti e fioriture;2;CISTUS salviifoliuM.png;95;matched
+Gaura lindheimerii alba;Arbusti e fioriture;2;Gaura lindheimerii alba.png;100;matched
+Gaura lindheimerii sisiyou pink;Arbusti e fioriture;2;gaura lindheimeri siskiyou pink.png;95;matched
+Gaura lindheimerii red color;Arbusti e fioriture;2;Gaura lindheimerii red.png;80;matched
+Gaura lindheimerii crimson butterflies;Arbusti e fioriture;2;Gaura lindheimerii crimson butterflies.png;100;matched
+Gaura lindheimerii rosy jane;Arbusti e fioriture;2;Gaura lindheimerii rosy jane.png;100;matched
+Pittosporo nano;Arbusti e fioriture;2;Pittosporo nano nano.png;100;matched
+Pittosporo tobira;Arbusti e fioriture;2;Pittosporo tobira.png;100;matched
+pittosporum tenuifolium dark diva;Arbusti e fioriture;1;pittosporum tenuifolium dark diva.png;100;matched
+pittosporum tenuifolium irene patterson;Arbusti e fioriture;1;pittosporum tenuifolium irene patterson.png;100;matched
+pittosporum tenuifolium kohuhu;Arbusti e fioriture;1;pittosporum tenuifolium kohuhu.png;100;matched
+pittosporum tenuifolium tahwiwi gold;Arbusti e fioriture;1;pittosporum tenuifolium tahwiwi gold.png;100;matched
+Eleagnus ebbingei;Arbusti e fioriture;2;ELAEAGNUS ebbingei.png;95;matched
+Eugenia new port;Arbusti e fioriture;2;eugenia newport.png;95;matched
+Eugenia myrtifolia;Arbusti e fioriture;2;eugenia myrtifolia.png;100;matched
+Myrtus communis;Arbusti e fioriture;2;Myrtus communis.png;100;matched
+myrtus communis ssp tarentina;Arbusti e fioriture;1;myrtus communis ssp tarentina.png;100;matched
+PHORMIUM;Arbusti e fioriture;2;phormium 3d.png;95;matched
+PHORMIUM tenax Variegatum;Arbusti e fioriture;2;phormium tenax variegatum.png;100;matched
+PHORMIUM tenax Rainbow Queen;Arbusti e fioriture;2;phormium tenax rainbow queen.png;100;matched
+PHORMIUM tenax Atropurpureum;Arbusti e fioriture;2;phormium tenax atropurpureum 2.png;100;matched
+ABELIA x grandiflora 'Prostata';Arbusti e fioriture;2;ABELIA x grandiflora 'Prostata'.png;100;matched
+ABELIA 'Edward Goucher';Arbusti e fioriture;2;ABELIA 'Edward Goucher'.png;100;matched
+Cineraria maritima;Arbusti e fioriture;2;senecio cineraria maritima jacobaea.png;95;matched
+Centaurea cineraria;Arbusti e fioriture;2;Centaurea cineraria.png;100;matched
+centaurea cineraria velvet;Arbusti e fioriture;1;cineraria centaurea velvet.png;100;matched
+Senecio - Brachyglottis greyi;Arbusti e fioriture;2;Senecio - Brachyglottis greyi.png;100;matched
+Senecio viravira;Arbusti e fioriture;2;;0;missing
+Lantana camara;Arbusti e fioriture;2;lantana camara.png;100;matched
+Lantana sellowiana;Arbusti e fioriture;2;lantana-sellowiana.png;100;matched
+Lantana sellowiana alba;Arbusti e fioriture;2;lantana sellowiana alba.png;100;matched
+Lantana sellowiana lutea;Arbusti e fioriture;2;lantana sellowiana lutea.png;100;matched
+Aster marina;Arbusti e fioriture;3;aster marina viola.png;95;matched
+Asteriscus Maritimus;Arbusti e fioriture;3;asteriscus-maritimus-giallo-.png;95;matched
+Vinca Maior;Arbusti e fioriture;3;vinca maior.png;100;matched
+Vinca Minor;Arbusti e fioriture;3;vinca minor.png;100;matched
+Echium fastuosum;Arbusti e fioriture;3;ECHIUM fastuosum pride of madeira.png;95;matched
+Trachelospermum jasminoides;Arbusti e fioriture;3;Trachelospermum jasminoides riconspermo.png;95;matched
+jasminum nudiflorum;Arbusti e fioriture;3;Jasminum Nudiflorum.png;100;matched
+Jasminum officinale;Arbusti e fioriture;1;Jasminum officinale.png;100;matched
+Ginestra;Arbusti e fioriture;3;ginestra.png;100;matched
+Teucrum fruticans;Arbusti e fioriture;3;teucrum.png;80;matched
+Bosso - buxus;Arbusti e fioriture;3;bosso pavimentazione.png;80;matched
+Pistacia lentiscus;Arbusti e fioriture;3;lentisco-pistacia-lentiscus.png;95;matched
+Ligustro;Arbusti e fioriture;3;ligustrum lucidus.png;80;matched
+Alloro - Laurus nobilis;Arbusti e fioriture;3;Laurus Nobilis.png;80;matched
+Arbutus unedo;Arbusti e fioriture;3;Arbutus-unedo.png;100;matched
+Allium millenium;Arbusti e fioriture;3;ALLIUM Millenium .png;100;matched
+Allium Giganteum;Arbusti e fioriture;3;allium giganteum.png;100;matched
+Allium neapolitanum;Arbusti e fioriture;3;allium neapolitanum.png;100;matched
+ALTHAEA ROSEA;Arbusti e fioriture;3;Althaea rosea - Hollyhock.png;95;matched
+ALTHAEA ROSEA MARS MAGIC;Arbusti e fioriture;3;Althaea Rosea Mars Magic.png;100;matched
+ALTHAEA ROSEA NIGRA;Arbusti e fioriture;3;althaea rosea-var-nigra.png;95;matched
+ALTHAEA ROSEA BLACKNIGHT;Arbusti e fioriture;3;Althaea Rosea Blacknight .png;100;matched
+ALTHAEA PALLIDA;Arbusti e fioriture;3;althaea pallida.png;100;matched
+ALTHAEA PLENA CHATERS RED;Arbusti e fioriture;3;althaea plena chaters red.png;100;matched
+ALTHAEA PLENA CHATERS YELLOW;Arbusti e fioriture;3;althaea plena chaters yellow.png;100;matched
+ALTHEA OFFICINALIS;Arbusti e fioriture;3;althea officinalis.png;100;matched
+ALTHEA PLENA CHATERS PINK;Arbusti e fioriture;3;althea plena chaters pink.png;100;matched
+LUNARIA ANNUA;Arbusti e fioriture;3;lunaria annuaria.png;95;matched
+Bougainvillea purple;Arbusti e fioriture;3;purple-queen-bougainvillea.png;90;matched
+Bougainvillea pink;Arbusti e fioriture;1;bouganvillea pink.png;95;matched
+Amelopsis veitchii;Arbusti e fioriture;3;Ampelopsis Veitchii.png;95;matched
+Lonicera caprifolium;Arbusti e fioriture;3;;0;missing
+LUPINUS **;Arbusti e fioriture;3;;0;missing
+Acero rosso giapponese;Alberelli;4;acero rosso giapponese.png;100;matched
+Calicanto - Chimonanthus praecox (L.);Alberelli;4;Calicanto-praecox.png;100;matched
+Calicanto - Chimonanthus florida;Arbusti e fioriture;1;CALYCANTHUS floridus.png;65;da_verificare
+carpobrotus edulis;Arbusti e fioriture;1;carpobrotus.png;80;matched
+CALLISTEMON;Alberelli;4;;0;missing
+Nandina Domestica;Alberelli;4;Nandina domestica.png;100;matched
+Stipa tenuissima;Graminacee e struttura;4;Stipa Tenuissima Pony Tails.png;95;matched
+Calamagrostis Avalanche;Graminacee e struttura;4;Calamagrostis Avalanche.png;100;matched
+calamagrostis brachytricha;Graminacee e struttura;1;calamagrostis brachytricha.png;100;matched
+calamagrostis karl foerster;Graminacee e struttura;1;calamagrostis karl foerster.png;100;matched
+calamagrostis overdam;Graminacee e struttura;1;calamagrostis overdam.png;100;matched
+carex brunnea jubilo;Graminacee e struttura;1;carex brunnea jubilo.png;100;matched
+carex hachijoensis maxigold;Graminacee e struttura;1;carex hachijoensis maxigold.png;100;matched
+Carex Milk Chocolate;Graminacee e struttura;1;Carex Milk Chocolate.png;100;matched
+Carex Oshimensis Evergold;Graminacee e struttura;1;Carex Oshimensis Evergold .png;100;matched
+Carex Buchananii;Graminacee e struttura;4;Carex Buchananii.png;100;matched
+Carex Oshimensis Evergreen;Graminacee e struttura;1;Carex Oshimensis Evergreen.png;100;matched
+Carex Testacea;Graminacee e struttura;1;Carex Testacea.png;100;matched
+carex testacea prairefire;Graminacee e struttura;1;carextestacea prairefire.png;90;matched
+cornus sanguinea;Arbusti e fioriture;1;cornus sanguinea.png;100;matched
+cortaderia rosea;Graminacee e struttura;1;cortaderia rosea.png;100;matched
+cortederia selloana;Graminacee e struttura;1;cortederia selloana.png;100;matched
+cortaderia selloana goldengoblin;Graminacee e struttura;1;cortaderia selloana goldengoblin.png;100;matched
+Ammophila Arenaria;Graminacee e struttura;4;ammophilia_arenaria.png;90;matched
+FESTUCA blauglut;Graminacee e struttura;4;festuca glauca blauglut.png;95;matched
+Festa glauca Ucthe;Arbusti e fioriture;1;Festa glauca Ucthe.png;100;matched
+festuca glauca intense;Graminacee e struttura;1;festuca glauca intense .png;100;matched
+festucaglauca azurit;Graminacee e struttura;1;festucaglauca azurit.png;100;matched
+PANICUM;Graminacee e struttura;4;;0;missing
+Pennisetum alope hameln;Graminacee e struttura;4;Pennisetum Alope Hameln.png;100;matched
+Pennisetum alopecuroides cassian;Graminacee e struttura;1;pennisetum alopecuroides cassian.png;100;matched
+Pennisetum alopecuroides japonicum;Graminacee e struttura;1;pennisetum alopecuroides japonicum.png;100;matched
+Pennisetum Alopecuroides Little Bunny;Graminacee e struttura;1;Pennisetum Alopecuroides Little Bunny.png;100;matched
+pennisetum alopecuroides moudry;Graminacee e struttura;1;pennisetum alopecuroides moudry.png;100;matched
+Pennisetum Alopecuroides RedHead;Graminacee e struttura;1;Pennisetum Alopecuroides RedHead.png;100;matched
+pennisetum alopecuroides viridescens;Graminacee e struttura;1;pennisetum alopecuroides viridescens.png;100;matched
+pennisetum karley rose;Graminacee e struttura;1;pennisetum karley rose.png;100;matched
+pennisetum setaceum rubrum;Graminacee e struttura;1;pennisetum setaceum rubrum.png;100;matched
+pennisetum villosum;Graminacee e struttura;1;pennisetum villosum.png;100;matched
+Pennisetum orientale Karleyrose;Graminacee e struttura;1;;0;missing
+Dasylirion serratifolium;Graminacee e struttura;4;DASYLIRION serratifolium.png;100;matched
+Dasylirion longissimum;Graminacee e struttura;4;DASYLIRION longissimum.png;100;matched
+Yucca rostratum;Graminacee e struttura;4;Yucca Rostrata.png;100;matched
+Yucca filamentosa;Graminacee e struttura;4;yucca filamentosa.png;100;matched
+Washingtonia robusta;Graminacee e struttura;4;Washingtonia_robusta.png;100;matched
+Chamaerops humilis;Graminacee e struttura;4;Chamaerops-humilis.png;100;matched
+Agave americana;Graminacee e struttura;4;agave americana.png;100;matched
+Agave montana;Graminacee e struttura;4;;0;missing
+Caltha palustris;Zone umide;4;;0;missing
+Canna Tropicanna - Durban;Zone umide;4;CANNA DURBAN.png;90;matched
+Canna Wyoming;Zone umide;4;Canna Wyoming.png;100;matched
+Canna Yellow King Humbert;Zone umide;4;canna yellow king humbert.png;100;matched
+Adiantum Pedatum;Zone umide;4;Adiantum Pedatum.png;100;matched
+ATHYRIUM FILIX FEMINA;Zone umide;4;athyrium filix femina .png;100;matched
+Petasites Officinalis- farfaccio maggiore;Zone umide;4;butterbur-petasites-hybridus-officinalis.png;90;matched
+matteuccia struthiopteris;Zone umide;4;matteuccia struthiopteris 01.png;100;matched
+Juncus ensifolius;Zone umide;4;Juncus ensifolius.png;100;matched
+ammophila arenaria;Zone umide;4;ammophilia_arenaria.png;90;matched
+Salix babylonica;Zone umide;4;salix babylonica.png;100;matched
+Schinus molle;Arbusti e fioriture;1;schinus molle.png;100;matched
+juniperus horizontalis;Karesansui;4;juniperus horizontalis.png;100;matched
+juniperus communis;Karesansui;5;juniperus communis.png;100;matched
+juniperus chinensis;Karesansui;5;juniperus chinensis.png;100;matched
+Juniperus chinensis blu alps;Karesansui;5;Juniperus chinensis blu alps.png;100;matched
+Juniperus squamoso blue star;Karesansui;5;juniperus squamata blue star.png;95;matched
+Juniperus blue carpet;Karesansui;5;juniperus squamata blue carpet.png;95;matched
+Sedum pachyclados;Karesansui;5;Sedum pachyclados.png;100;matched
+Sedum rubrotinctum;Karesansui;5;sedum rubrotinctum.png;100;matched
+Sempervivum tectorum;Karesansui;5;Sempervivum tectorum.png;100;matched
+dichondra repens;Camminamenti;5;dichondra repens.png;100;matched
+Gazania rigens;Arbusti e fioriture;1;gazania strisciante gazania rigens.png;95;matched
+Aenium urbicim Schwartzkopf;Arbusti e fioriture;1;aeonium urbicum schwartzkopf.png;95;matched
+aeonium urbicum;Graminacee e struttura;1;aeonium urbicum.png;100;matched
+salvia officinale;Aromatiche;1;Salvia Officinale no fiori.png;95;matched
+agave americana variegata;Graminacee e struttura;1;agave americana.png;80;matched
+agave parryi;Graminacee e struttura;1;agave parryi.png;100;matched
+Ligustrum ;Arbusti e fioriture;1;ligustrum.png;100;matched
+Timo serpillo;Aromatiche;1;timo serpillo.png;100;matched
+timo longicaulis;Aromatiche;1;timo longicaulis.png;100;matched
+Verbena strisciante;Aromatiche;1;verbena strisciante.png;100;matched
+artemisia arbotanum;Aromatiche;1;artemisia abrotanum.png;95;matched
+artemisia powis castle;Aromatiche;1;artemisia Powis Castle.png;100;matched
+artemisia silver lining;Aromatiche;1;Artemisia Silver Lining.png;100;matched
+artemisia stelleriana morris;Aromatiche;1;artemisia stelleriana morris.png;100;matched
+Ballota pseudodictamnus;Arbusti e fioriture;1;ballota pseudodictamnus.png;100;matched
+buddleja davidii nanho blue;Arbusti e fioriture;1;buddleja davidii nanho blue.png;100;matched
+buddleja davidii summer beauty;Arbusti e fioriture;1;buddleja davidii summer beauty.png;100;matched
+buddleja davidii;Arbusti e fioriture;1;buddleja davidii.png;100;matched
+buddleja davidii harlequin;Arbusti e fioriture;1;buddleja davidii harlequin.png;100;matched
+alyogyne huegelii;Arbusti e fioriture;1;alyogyne huegelii.png;100;matched
+athyrium filix femina;Arbusti e fioriture;1;athyrium filix femina.png;100;matched
+athyrium niponicum burgundy lace;Arbusti e fioriture;1;athyrium niponicum burgundy lace.png;100;matched
+caragana arborescens;Arbusti e fioriture;1;caragana arborescens.png;100;matched
+thumbalgia violacea;Arbusti e fioriture;1;thumbalgia violacea.png;100;matched
+Alocasia orecchio d’elefante;Arbusti e fioriture;1;alocasia orecchio di elefante.png;95;matched
+dwarf yucca;Graminacee e struttura;1;dwarf yucca.png;100;matched
+Echeveria;Arbusti e fioriture;1;Escheveria a.png;85;matched
+ECHIUM candicans;Arbusti e fioriture;1;ECHIUM candicans pride of madeira.png;95;matched
+ERIGERON karvinskianus;Arbusti e fioriture;1;ERIGERON karvinskianus.png;100;matched
+escheveria curly;Arbusti e fioriture;1;escheveria curly.png;100;matched
+escheveria rubra;Arbusti e fioriture;1;escheveria rubra.png;100;matched
+escheveria;Arbusti e fioriture;1;escheveria.png;100;matched
+hypericum hidcote;Arbusti e fioriture;1;hypericum hidcote.png;100;matched
+sterlizia nicolai;Arbusti e fioriture;1;sterlizia nicolai.png;100;matched
+Calycothome villosa, Link - Sparzio Spinoso;Arbusti e fioriture;1;Calycothome villosa, Link - Sparzio Spinoso.png;100;matched
+Handroanthus impetiginosus;Arbusti e fioriture;1;Handroanthus impetiginosus.png;100;matched
+Handroanthus chrisotricus;Arbusti e fioriture;1;Handroanthus chrisotricus.png;100;matched
+Tecoma x smithii;Arbusti e fioriture;1;Tecoma x smithii.png;100;matched
+Rosmarinus officinalis;Aromatiche;1;Rosmarinus officinalis.png;100;matched
+Cyathea sp. Ecuador grande;Arbusti e fioriture;1;Cyathea sp. Ecuador grande.png;100;matched
+Cyathea sp. Ecuador;Arbusti e fioriture;1;Cyathea sp. Ecuador.png;100;matched
+Cyathea cooperi;Arbusti e fioriture;1;cyathea cooperi.png;100;matched
+Cyathea tomentosissima;Arbusti e fioriture;1;Cyathea tomentosissima.png;100;matched
+Cyathea lunulata;Arbusti e fioriture;1;Cyathea lunulata.png;100;matched
+Dicksonia antarctica;Arbusti e fioriture;1;Dicksonia antarctica.png;100;matched
+Dicksonia fibrosa;Arbusti e fioriture;1;Dicksonia fibrosa.png;100;matched
+Cheniella corymbosa;Arbusti e fioriture;1;Cheniella corymbosa.png;100;matched
+Bauhinia variegata;Arbusti e fioriture;1;Bauhinia variegata.png;100;matched
+Bauhinia hookeri;Arbusti e fioriture;1;Bauhinia hookeri.png;100;matched
+Lagerstroemia speciosa;Arbusti e fioriture;1;Lagerstroemia speciosa.png;100;matched
+Inga edulis;Arbusti e fioriture;1;Inga edulis.png;100;matched
+Musa sp. (probabilmente zifui);Arbusti e fioriture;1;Musa sp. (probabilmente zifui).png;100;matched
+Acacia cardiophylla;Arbusti e fioriture;1;Acacia cardiophylla.png;100;matched
+Acacia elongata;Arbusti e fioriture;1;Acacia elongata.png;100;matched
+Acacia brachybotrya;Arbusti e fioriture;1;Acacia brachybotrya.png;100;matched
+Acacia mearnsii;Arbusti e fioriture;1;Acacia mearnsii.png;100;matched
+Acacia macradenia;Arbusti e fioriture;1;Acacia macradenia.png;100;matched
+Acacia lasiocarpa;Arbusti e fioriture;1;Acacia lasiocarpa.png;100;matched
+Acacia retinoides;Arbusti e fioriture;1;Acacia retinoides.png;100;matched
+Acacia rigens;Arbusti e fioriture;1;Acacia rigens.png;100;matched
+Acacia colei colei;Arbusti e fioriture;1;Acacia colei colei.png;100;matched
+Acacia claire de lune;Arbusti e fioriture;1;Acacia claire de lune.png;100;matched
+Acacia covenyi;Arbusti e fioriture;1;Acacia covenyi.png;100;matched
+Acacia lanigera;Arbusti e fioriture;1;Acacia lanigera.png;100;matched
+Tibouchina alpestris;Arbusti e fioriture;1;Tibouchina alpestris.png;100;matched
+tibouchina sp Bolivia;Arbusti e fioriture;1;tibouchina sp Bolivia.png;100;matched
+Tibouchina laxa;Arbusti e fioriture;1;Tibouchina laxa.png;100;matched
+Tibouchina mutabilis;Arbusti e fioriture;1;Tibouchina mutabilis.png;100;matched
+Meriania nobilis;Arbusti e fioriture;1;Meriania nobilis.png;100;matched
+Meriania hernandoi;Arbusti e fioriture;1;Meriania hernandoi.png;100;matched
+Cistus heterophyllus;Arbusti e fioriture;1;Cistus heterophyllus.png;100;matched
+Cistus creticus;Arbusti e fioriture;1;Cistus creticus.png;100;matched
+Cistus albidus;Arbusti e fioriture;1;cistus albidus.png;100;matched
+Cistus salvifolium;Arbusti e fioriture;1;CISTUS salviifoliuM.png;95;matched
+Cistus symphytifolius;Arbusti e fioriture;1;Cistus symphytifolius.png;100;matched
+Cistus ladanifer;Arbusti e fioriture;1;cistus ladanifer.png;100;matched
+Cistus populifolius;Arbusti e fioriture;1;Cistus populifolius.png;100;matched
+Citus incanus;Arbusti e fioriture;1;cistus incanus.png;95;matched
+Salvia pomifera;Aromatiche;1;Salvia pomifera.png;100;matched
+Salvia candelabrum;Aromatiche;1;Salvia candelabrum.png;100;matched
+Salvia canariensis;Aromatiche;1;Salvia canariensis.png;100;matched
+Teline stenopetala;Arbusti e fioriture;1;Teline stenopetala.png;100;matched
+Teline microphylla;Arbusti e fioriture;1;Teline microphylla.png;100;matched
+Teline maderensis;Arbusti e fioriture;1;Teline maderensis.png;100;matched
+Adenocarpus foliosus;Arbusti e fioriture;1;Adenocarpus foliosus.png;100;matched
+Genista aetnensis;Arbusti e fioriture;1;Genista aetnensis.png;100;matched
+Hypericun empetrifolius;Arbusti e fioriture;1;Hypericun empetrifolius.png;100;matched
+Hypericum canariense;Arbusti e fioriture;1;Hypericum canariense.png;100;matched
+Hypericum sp Laos;Arbusti e fioriture;1;Hypericum sp Laos.png;100;matched
+Ptilostemon chamapeuce;Arbusti e fioriture;1;Ptilostemon chamapeuce.png;100;matched
+Argyrocytisus battandieri;Arbusti e fioriture;1;Argyrocytisus battandieri.png;100;matched
+Retama monosperma;Arbusti e fioriture;1;Retama monosperma .png;100;matched
+Stipa_austroitalica;Graminacee e struttura;1;Stipa_austroitalica.png;100;matched
+Arum apulum (Carano) P. C. Boyce gigaro pugliese;Arbusti e fioriture;1;Arum apulum (Carano) P. C. Boyce gigaro pugliese.png;100;matched
+Red robin;Arbusti e fioriture;;red robin.png;100;matched
+muhlenbergia capillaris;Graminacee e struttura;;muhlenbergia capillaris.png;100;matched
+Muhlenbergia reverchioni;Graminacee e struttura;;Muhlenbergia reverchioni.png;100;matched
+Miscanthus Flamingo;Graminacee e struttura;;Miscanthus Flamingo.png;100;matched
+miscanthus memory;Graminacee e struttura;;miscanthus memory.png;100;matched
+miscanthus morning light;Graminacee e struttura;;miscanthus morning light.png;100;matched
+miscanthus nepalensis shikola dorata;Graminacee e struttura;;miscanthus nepalensis shikola dorata.png;100;matched
+miscanthus sinensis adagio;Graminacee e struttura;;miscanthus sinensis adagio.png;100;matched
+miscanthus sinensis cut one;Graminacee e struttura;;miscanthus sinensis cut one.png;100;matched
+miscanthus sinensis ferner osten;Graminacee e struttura;;miscanthus sinensis ferner osten.png;100;matched
+miscanthus sinensis flamingo;Graminacee e struttura;;miscanthus sinensis flamingo.png;100;matched
+miscanthus sinensis ghana;Graminacee e struttura;;miscanthus sinensis ghana.png;100;matched
+miscanthus sinensis gnome;Graminacee e struttura;;miscanthus sinensis gnome.png;100;matched
+miscanthus sinensis gold bar;Graminacee e struttura;;miscanthus sinensis gold bar.png;100;matched
+miscanthus sinensis gracillimus;Graminacee e struttura;;miscanthus sinensis gracillimus.png;100;matched
+miscanthus sinensis graziella;Graminacee e struttura;;miscanthus sinensis graziella.png;100;matched
+miscanthus sinensis kleine silberspinne;Graminacee e struttura;;miscanthus sinensis kleine silberspinne.png;100;matched
+Miscanthus sinensis KleinFontane;Graminacee e struttura;;Miscanthus sinensis KleinFontane.png;100;matched
+miscanthus sinensis malepartus;Graminacee e struttura;;miscanthus sinensis malepartus.png;100;matched
+miscanthus sinensis memory;Graminacee e struttura;;miscanthus sinensis memory.png;100;matched
+miscanthus sinensis morning light;Graminacee e struttura;;miscanthus sinensis morning light.png;100;matched
+miscanthus sinensis purple fall;Graminacee e struttura;;miscanthus sinensis purple fall.png;100;matched
+miscanthus sinensis purpurascens;Graminacee e struttura;;miscanthus sinensis purpurascens.png;100;matched
+miscanthus zebrato;Graminacee e struttura;;miscanthus zebrato.png;100;matched
+Cupressus arizonica;;;Cupressus arizonica .png;;matched
+Cupressus funebris;;;cupressus-funebris.png;;matched
+Cupressus macrocarpa;;;Cupressus_macrocarpa.png;;matched
+Cupressus sempervirens;;;cupressus sempervirens.png;;matched
+Cupressus torulosa;;;cupressus torulosa.png;;matched
+Abies alba;;;abides-alba.png;;matched
+Abies amabilis;;;abies-amabilis.png;;matched
+Abies balsamea;;;Abies balsamea.png;;matched
+ Abies cephalonica;;;abies-cephalonica.png;;matched
+Abies concolor;;;abies-concolor.png;;matched
+ Abies delavayi;;;Abies_delavayi.png;;matched
+Abies firma;;;abies-firma.png;;matched
+Abies fraseri;;;abies fraseri.png;;matched
+ Abies grandis;;;Abies grandis.png;;matched
+ Abies homolepis;;;abies homolepis.png;;matched
+ Abies lasiocarpa;;;abies lasiocarpo.png;;matched
+ Abies magnifica;;;Abies_magnifica.png;;matched
+Abies mariesii;;;abies mariesii.png;;matched
+Abies nordmanniana;;;abies-nordmanniana.png;;matched
+Abies pindrow;;;abies pindrow.png;;matched
+Abies procera;;;Abies_procera.png;;matched
+Abies recurvata;;;Abies recurvata.png;;matched
+Abies religiosa;;;Abies+religiosa.png;;matched
+Abies sachalinensis;;;abies_sachalinensis.png;;matched
+Abies sibirica;;;abies sibirica.png;;matched
+Abies spectabilis;;;Abies-spectabilis.png;;matched
+Abies squamata;;;abies squamata.png;;matched
+Abies veitchii;;;abies_veitchii.png;;matched
+Abies veitchii sikokiana;;;abies veitchii sikokiana.png;;matched
+Pinus halepensis;;;pinus-halepensis.png;;matched
+Pinus sylvestris;;;pinus-sylvestris.png;;matched
+Pinus pinaster;;;pinus pinaster.png;;matched
+Pinus pinea;;;Pinus-pinea.png;;matched
+Pinus nigra;;;Pinus-nigra.png;;matched
+Pinus nigra laricio;;;Pinus-nigra-subsp-laricio.png;;matched
+Pinus mugo;;;Pinus-mugo-mughus-.png;;matched
+Pinus cembra;;;pinus-cembra.png;;matched
+Pinus roxburghii;;;Pinus-roxburghii-.png;;matched
+Pinus sabiniana;;;pinus-sabiniana-2.png;;matched
+Pinus serotina;;;pino-di-stagno-pinus-serotina.png;;matched
+Pinus strobus;;;pinus-strobus.png;;matched
+Pinus stropus pendula;;;Pinusstrobus formPENDULA.png;;matched
+Pinus tabuliformis;;;pinus tabiliformis .png;;matched
+Pinus taeda;;;pinus_taeda_3.png;;matched
+Pinus aristata;;;Pinus_aristata.png;;matched
+Pinus banksiana;;;pinus banksiana.png;;matched
+Pinus bungeana;;;pinus bungeana.png;;matched
+Pinus contorta;;;Pinus+contorta.png;;matched
+Pinus coulteri;;;pinus coulteri __.png;;matched
+Pinus densiflora;;;Pinus-Densiflora-.png;;matched
+Pinus ponderosa;;;ponderosa-pine.png;;matched
+Ceratonia Siliqua;;;CERATONIA-SILIQUA.png;;matched
