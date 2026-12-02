@@ -5,7 +5,7 @@ const { URL } = require("node:url");
 const { timingSafeEqual } = require("node:crypto");
 
 const rootDirectory = __dirname;
-const host = process.env.HOST || "127.0.0.1";
+// La porta è definita in fondo al file, prima di server.listen
 const port = Number(process.env.PORT) || 8080;
 const wmsEndpoint = "https://webapps.sit.puglia.it/arcgis/services/Operationals3/CartaPedologica/MapServer/WMSServer";
 const creaEndpoint = "http://annuario.crea.gov.it/bancadati/wp_json.php";

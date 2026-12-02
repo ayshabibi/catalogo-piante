@@ -3,5 +3,11 @@ node_modules/
 .DS_Store
 __pycache__/
 *.pyc
-LEGENDA FOTO PIANTE.pdf
-catalogo piante 01.pdf
+*.pdf
+*.py
+pfaf data/
+giardini-eventi/
+erbario lista 2/
+data/*.csv
+data/*.txt
+data/*.pre-*
