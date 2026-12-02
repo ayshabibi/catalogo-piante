@@ -6,7 +6,7 @@ const { timingSafeEqual } = require("node:crypto");
 
 const rootDirectory = __dirname;
 // La porta è definita in fondo al file, prima di server.listen
-const port = Number(process.env.PORT) || 8080;
+//const port = Number(process.env.PORT) || 8080;
 const wmsEndpoint = "https://webapps.sit.puglia.it/arcgis/services/Operationals3/CartaPedologica/MapServer/WMSServer";
 const creaEndpoint = "http://annuario.crea.gov.it/bancadati/wp_json.php";
 const esdacEndpoint = "https://esdac.jrc.ec.europa.eu/geoserver/ows";
