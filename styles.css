@@ -1337,37 +1337,20 @@ h2 {
 @media print {
   @page { size: A4 portrait; margin: 15mm 14mm; }
   body { background: #fff !important; color: #243328 !important; }
-  body * { visibility: hidden !important; }
-  #selection-dialog,
-  #selection-print-report,
-  #selection-print-report * { visibility: visible !important; }
-  #selection-dialog {
-    display: block !important;
-    position: static !important;
-    inset: auto !important;
-    width: auto !important;
-    max-width: none !important;
-    max-height: none !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    overflow: visible !important;
-    border: 0 !important;
-    background: #fff !important;
-    box-shadow: none !important;
-  }
-  #selection-dialog > :not(#selection-print-report) { display: none !important; }
+  body > *:not(#selection-print-report) { display: none !important; }
   #selection-print-report {
     display: block !important;
     position: static !important;
-    inset: auto !important;
     width: auto !important;
     margin: 0 !important;
     padding: 0 !important;
+    visibility: visible !important;
     color: #243328 !important;
     font: 10pt/1.45 Arial, sans-serif !important;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
+  #selection-print-report * { visibility: visible !important; }
   .selection-print-header {
     margin-bottom: 7mm;
     padding-bottom: 4mm;
@@ -1405,6 +1388,12 @@ h2 {
     border-bottom: 1px solid #e0e4dd;
     break-inside: avoid;
     page-break-inside: avoid;
+    break-after: page;
+    page-break-after: always;
+  }
+  .selection-print-item:last-child {
+    break-after: auto;
+    page-break-after: auto;
   }
   .selection-print-figure { margin: 0; }
   .selection-print-photo {

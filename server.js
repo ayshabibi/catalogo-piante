@@ -11,6 +11,11 @@ const wmsEndpoint = "https://webapps.sit.puglia.it/arcgis/services/Operationals3
 const creaEndpoint = "http://annuario.crea.gov.it/bancadati/wp_json.php";
 const esdacEndpoint = "https://esdac.jrc.ec.europa.eu/geoserver/ows";
 const soilGridEndpoint = "https://rest.isric.org/soilgrids/v2.0/properties/query";
+const arpaMeteoStationsEndpoint = "https://dati.arpa.puglia.it/Meteo/stazioni.jsp";
+const arpaMeteoDataEndpoint = "https://dati.arpa.puglia.it/Meteo/dati.jsp";
+const nasaPowerWindEndpoint = "https://power.larc.nasa.gov/api/temporal/climatology/point";
+const windFetchTimeoutMs = 15000;
+const maxArpaStationDistanceKm = 100;
 const gbifImageTimeoutMs = 8000;
 const gbifImageMaxBytes = 12 * 1024 * 1024;
 const gbifImageContentTypes = new Set(["image/avif", "image/gif", "image/jpeg", "image/png", "image/webp"]);
@@ -699,6 +704,249 @@ async function handleSoilGrid(request, response, url) {
   }
 }
 
+function distanceBetweenCoordinatesKm(lat1, lon1, lat2, lon2) {
+  const radians = (degrees) => degrees * Math.PI / 180;
+  const latitudeDelta = radians(lat2 - lat1);
+  const longitudeDelta = radians(lon2 - lon1);
+  const haversine = Math.sin(latitudeDelta / 2) ** 2
+    + Math.cos(radians(lat1)) * Math.cos(radians(lat2)) * Math.sin(longitudeDelta / 2) ** 2;
+  return 6371 * 2 * Math.atan2(Math.sqrt(haversine), Math.sqrt(1 - haversine));
+}
+
+function parseCsvRow(line) {
+  const fields = [];
+  let field = "";
+  let quoted = false;
+  for (let index = 0; index < line.length; index += 1) {
+    const character = line[index];
+    if (character === '"') {
+      if (quoted && line[index + 1] === '"') {
+        field += '"';
+        index += 1;
+      } else {
+        quoted = !quoted;
+      }
+    } else if (character === "," && !quoted) {
+      fields.push(field);
+      field = "";
+    } else {
+      field += character;
+    }
+  }
+  fields.push(field);
+  return fields;
+}
+
+function parseArpaWindCsv(csv) {
+  const lines = String(csv).trim().split(/\r?\n/);
+  if (lines.length < 2) throw new Error("ARPA non ha restituito osservazioni del vento.");
+  const headers = parseCsvRow(lines.shift()).map((header) => header.trim());
+  const column = (name) => headers.indexOf(name);
+  const indices = {
+    date: column("data_ora"),
+    mean: column("velocita_vento_avg"),
+    max: column("velocita_vento_max"),
+    windCode: column("cod_validazione_velocita_vento"),
+    direction: column("direzione_vento_gradi"),
+    directionCode: column("cod_validazione_direzione_vento"),
+  };
+  if (Object.values(indices).some((index) => index < 0)) {
+    throw new Error("CSV ARPA senza le colonne del vento attese.");
+  }
+
+  const toNumber = (value) => {
+    if (!value || value.trim() === "") return null;
+    const number = Number(value);
+    return Number.isFinite(number) && number >= 0 && number !== -999 ? number : null;
+  };
+  let meanSum = 0;
+  let meanCount = 0;
+  let maxGust = null;
+  let directionX = 0;
+  let directionY = 0;
+  let directionCount = 0;
+  let periodStart = null;
+  let periodEnd = null;
+
+  for (const line of lines) {
+    if (!line.trim()) continue;
+    const row = parseCsvRow(line);
+    if (row[indices.windCode] !== "1") continue;
+    const mean = toNumber(row[indices.mean]);
+    const maximum = toNumber(row[indices.max]);
+    if (mean !== null) {
+      meanSum += mean;
+      meanCount += 1;
+      periodStart = !periodStart || row[indices.date] < periodStart ? row[indices.date] : periodStart;
+      periodEnd = !periodEnd || row[indices.date] > periodEnd ? row[indices.date] : periodEnd;
+    }
+    if (maximum !== null) maxGust = maxGust === null ? maximum : Math.max(maxGust, maximum);
+
+    const direction = toNumber(row[indices.direction]);
+    if (row[indices.directionCode] === "1" && direction !== null && direction < 360) {
+      const radians = direction * Math.PI / 180;
+      const weight = mean !== null && mean > 0 ? mean : 1;
+      directionX += Math.cos(radians) * weight;
+      directionY += Math.sin(radians) * weight;
+      directionCount += 1;
+    }
+  }
+  if (!meanCount && maxGust === null) throw new Error("ARPA non ha restituito misure del vento validate.");
+
+  return {
+    meanSpeed: meanCount ? meanSum / meanCount : null,
+    maxGust,
+    direction: directionCount
+      ? (Math.atan2(directionY, directionX) * 180 / Math.PI + 360) % 360
+      : null,
+    periodStart,
+    periodEnd,
+  };
+}
+
+async function fetchArpaWind(lat, lon) {
+  const { response: stationResponse, body: stationBody } =
+    await fetchTextWithTimeout(arpaMeteoStationsEndpoint, windFetchTimeoutMs);
+  if (!stationResponse.ok) throw new Error(`Elenco stazioni ARPA: HTTP ${stationResponse.status}.`);
+  const stationPayload = JSON.parse(stationBody);
+  const stations = (stationPayload.features || [])
+    .filter((feature) => feature.properties?.rete === "Meteo")
+    .map((feature) => {
+      const [stationLon, stationLat] = feature.geometry?.coordinates || [];
+      return {
+        id: String(feature.properties.id_station || ""),
+        name: String(feature.properties.comune || feature.properties.indirizzo || "").trim(),
+        lat: Number(stationLat),
+        lon: Number(stationLon),
+      };
+    })
+    .filter((station) => station.id && station.name && Number.isFinite(station.lat) && Number.isFinite(station.lon))
+    .map((station) => ({
+      ...station,
+      distanceKm: distanceBetweenCoordinatesKm(lat, lon, station.lat, station.lon),
+    }))
+    .sort((first, second) => first.distanceKm - second.distanceKm);
+
+  const nearest = stations[0];
+  if (!nearest || nearest.distanceKm > maxArpaStationDistanceKm) {
+    return {
+      data: null,
+      reason: nearest
+        ? `La stazione ARPA più vicina (${nearest.name}) dista ${nearest.distanceKm.toFixed(1)} km.`
+        : "Nessuna stazione ARPA della rete Meteo disponibile.",
+    };
+  }
+
+  const dataUrl = new URL(arpaMeteoDataEndpoint);
+  dataUrl.searchParams.set("id_station", nearest.id);
+  dataUrl.searchParams.set("year", String(new Date().getFullYear()));
+  const { response: dataResponse, body } = await fetchTextWithTimeout(dataUrl, windFetchTimeoutMs);
+  if (!dataResponse.ok) throw new Error(`Dati ARPA per ${nearest.name}: HTTP ${dataResponse.status}.`);
+
+  return {
+    data: {
+      ...parseArpaWindCsv(body),
+      source: `ARPA Puglia — ${nearest.name}`,
+      sourceId: "arpaWind",
+      station: nearest.name,
+      stationDistanceKm: Number(nearest.distanceKm.toFixed(1)),
+      maxGustLabel: "Massimo registrato da ARPA (serie 30 minuti)",
+      units: { speed: "m/s", direction: "°" },
+    },
+    reason: "",
+  };
+}
+
+function nasaPowerValue(parameters, name, key = "ANN") {
+  const value = Number(parameters?.[name]?.[key]);
+  return Number.isFinite(value) && value !== -999 ? value : null;
+}
+
+async function fetchNasaPowerWind(lat, lon) {
+  const nasaUrl = new URL(nasaPowerWindEndpoint);
+  nasaUrl.searchParams.set("parameters", "WS2M,WS2M_MAX,WD2M");
+  nasaUrl.searchParams.set("community", "RE");
+  nasaUrl.searchParams.set("longitude", String(lon));
+  nasaUrl.searchParams.set("latitude", String(lat));
+  nasaUrl.searchParams.set("format", "JSON");
+  const { response, body } = await fetchTextWithTimeout(nasaUrl, windFetchTimeoutMs);
+  if (!response.ok) throw new Error(`NASA POWER ha risposto HTTP ${response.status}.`);
+  const payload = JSON.parse(body);
+  const parameters = payload?.properties?.parameter || {};
+  const monthlyMaxima = Object.entries(parameters.WS2M_MAX || {})
+    .filter(([month]) => month !== "ANN")
+    .map(([, value]) => Number(value))
+    .filter((value) => Number.isFinite(value) && value !== -999);
+  const meanSpeed = nasaPowerValue(parameters, "WS2M");
+  const maxGust = nasaPowerValue(parameters, "WS2M_MAX")
+    ?? (monthlyMaxima.length ? Math.max(...monthlyMaxima) : null);
+  const direction = nasaPowerValue(parameters, "WD2M");
+  if (meanSpeed === null && maxGust === null && direction === null) {
+    throw new Error("NASA POWER non ha restituito valori del vento utilizzabili.");
+  }
+
+  return {
+    source: "NASA POWER",
+    sourceId: "nasaPowerWind",
+    meanSpeed,
+    maxGust,
+    maxGustLabel: "Massimo climatologico WS2M_MAX (non raffica osservata)",
+    direction,
+    units: { speed: "m/s", direction: "°" },
+    period: payload.header?.range || "Climatologia NASA POWER",
+  };
+}
+
+async function handleWind(request, response, url) {
+  if (request.method === "OPTIONS") {
+    response.writeHead(204);
+    response.end();
+    return;
+  }
+  if (request.method !== "GET") {
+    sendJson(response, 405, { error: "Usa GET per interrogare i dati del vento." });
+    return;
+  }
+
+  const latText = url.searchParams.get("lat");
+  const lonText = url.searchParams.get("lon");
+  const lat = latText === null || latText.trim() === "" ? NaN : Number(latText);
+  const lon = lonText === null || lonText.trim() === "" ? NaN : Number(lonText);
+  if (!Number.isFinite(lat) || lat < -90 || lat > 90 || !Number.isFinite(lon) || lon < -180 || lon > 180) {
+    sendJson(response, 400, { error: "Coordinate mancanti o fuori dai limiti geografici." });
+    return;
+  }
+
+  let fallbackReason = "";
+  try {
+    const arpa = await fetchArpaWind(lat, lon);
+    if (arpa.data) {
+      const { periodStart, periodEnd } = arpa.data;
+      arpa.data.period = periodStart && periodEnd
+        ? `${periodStart} – ${periodEnd}`
+        : `Serie annuale ${new Date().getFullYear()}`;
+      sendJson(response, 200, arpa.data);
+      return;
+    }
+    fallbackReason = arpa.reason;
+  } catch (error) {
+    fallbackReason = `ARPA Puglia non disponibile: ${error.message}`;
+    console.warn("Recupero vento ARPA non riuscito; provo NASA POWER:", error);
+  }
+
+  try {
+    const nasa = await fetchNasaPowerWind(lat, lon);
+    sendJson(response, 200, { ...nasa, fallbackReason });
+  } catch (error) {
+    console.error("Recupero vento NASA POWER non riuscito:", error);
+    sendJson(response, 502, {
+      error: "Nessuna fonte del vento ha restituito dati utilizzabili.",
+      fallbackReason,
+      nasaError: error.message,
+    });
+  }
+}
+
 async function serveStatic(request, response, url) {
   if (request.method !== "GET" && request.method !== "HEAD") {
     response.writeHead(405, { Allow: "GET, HEAD" });
@@ -754,6 +1002,28 @@ async function serveStatic(request, response, url) {
 }
 
 const server = http.createServer(async (request, response) => {
+  // Basic Auth (escludi /api/ per non bloccare le chiamate interne)
+  if (!request.url.startsWith("/api/")) {
+    const users = process.env.BASIC_AUTH_USERS
+      ? JSON.parse(process.env.BASIC_AUTH_USERS)
+      : {};
+    const authHeader = request.headers.authorization || "";
+    let isAuthorized = false;
+    if (authHeader.startsWith("Basic ")) {
+      try {
+        const [user, pass] = Buffer.from(authHeader.slice(6), "base64").toString().split(":");
+        if (users[user] && users[user] === pass) isAuthorized = true;
+      } catch (e) { /* header malformato */ }
+    }
+    if (!isAuthorized) {
+      response.writeHead(401, {
+        "WWW-Authenticate": 'Basic realm="Erbario Privato"',
+        "Content-Type": "text/plain; charset=utf-8"
+      });
+      response.end("Accesso riservato.");
+      return;
+    }
+  }
   const url = new URL(request.url, "http://localhost");
   if (url.pathname.startsWith("/api/")) setCorsHeaders(request, response);
 
@@ -771,6 +1041,10 @@ const server = http.createServer(async (request, response) => {
   }
   if (url.pathname === "/api/soilgrids") {
     await handleSoilGrid(request, response, url);
+    return;
+  }
+  if (url.pathname === "/api/wind") {
+    await handleWind(request, response, url);
     return;
   }
   if (url.pathname === "/api/gbif-image") {

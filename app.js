@@ -2079,18 +2079,30 @@ async function printSelection() {
   await Promise.all(selected.map(resolveScientificName));
 
   const report = renderSelectionPrintReport(selected);
+  const reportParent = report.parentNode;
+  const reportNextSibling = report.nextSibling;
+  document.body.append(report);
   const originalTitle = document.title;
   document.title = `Erbario - Lista piante selezionate (${selected.length})`;
   await waitForSelectionPrintImages(report);
 
+  let cleanedUp = false;
   const cleanup = () => {
+    if (cleanedUp) return;
+    cleanedUp = true;
     report.hidden = true;
     report.classList.remove("is-preparing");
     report.removeAttribute("aria-hidden");
+    if (reportNextSibling?.parentNode === reportParent) {
+      reportParent.insertBefore(report, reportNextSibling);
+    } else {
+      reportParent.append(report);
+    }
     document.title = originalTitle;
   };
   window.addEventListener("afterprint", cleanup, { once: true });
   try {
+    report.hidden = false;
     window.print();
   } catch (error) {
     cleanup();
