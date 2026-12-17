@@ -163,9 +163,9 @@ Juncus ensifolius;Zone umide;4;Juncus ensifolius.png;100;matched
 ammophila arenaria;Zone umide;4;ammophilia_arenaria.png;90;matched
 Salix babylonica;Zone umide;4;salix babylonica.png;100;matched
 Schinus molle;Arbusti e fioriture;1;schinus molle.png;100;matched
-juniperus horizontalis;Karesansui;4;juniperus horizontalis.png;100;matched
-juniperus communis;Karesansui;5;juniperus communis.png;100;matched
-juniperus chinensis;Karesansui;5;juniperus chinensis.png;100;matched
+Juniperus horizontalis;Karesansui;4;juniperus horizontalis.png;100;matched
+Juniperus communis;Karesansui;5;juniperus communis.png;100;matched
+Juniperus chinensis;Karesansui;5;juniperus chinensis.png;100;matched
 Juniperus chinensis blu alps;Karesansui;5;Juniperus chinensis blu alps.png;100;matched
 Juniperus squamoso blue star;Karesansui;5;juniperus squamata blue star.png;95;matched
 Juniperus blue carpet;Karesansui;5;juniperus squamata blue carpet.png;95;matched
@@ -346,3 +346,50 @@ Ceratonia Siliqua;Alberelli;;CERATONIA-SILIQUA.png;100;matched
 Viburnum Tinus;Arbusti e fioriture;;viburnum tinus.png;100;matched;
 Agave Victoriae Reginae;Graminacee e struttura;;Agave-Victoriae-Reginae.png;100;matched;
 Agave attenuata Salm-Dyck;Graminacee e struttura;;Agave attenuata Salm-Dyck LC.png;;
+Acacia dealbata;Alberelli;;;0;missing
+Acacia retinodes;Alberelli;;;0;missing
+Celtis tournefortii;Alberelli;;;0;missing
+Juniperus drupacea;Alberelli;;;0;missing
+Juniperus oxycedrus;Alberelli;;;0;missing
+Liquidambar orientalis;Alberelli;;;0;missing
+Melia azederach;Alberelli;;;0;missing
+Pistacia atlantica;Alberelli;;;0;missing
+Pistacia terebinthus;Alberelli;;;0;missing
+Pyrus persica;Alberelli;;;0;missing
+Pyrus syriaca;Alberelli;;;0;missing
+Quercus ilex;Alberelli;;;0;missing
+Quercus ilex ballota;Alberelli;;;0;missing
+Quercus suber;Alberelli;;;0;missing
+Quercus suber occidentalis;Alberelli;;;0;missing
+Tamarix africana;Alberelli;;;0;missing
+Tamarix canariensis;Alberelli;;;0;missing
+Yucca aloifolia;Arbusti e fioriture;;;0;missing
+Nerium oleander;Arbusti e fioriture;;;0;missing
+Prunus serrulata;Alberelli;;;0;missing
+Prunus mume;Alberelli;;;0;missing
+Ficus carica;Alberelli;;;0;missing
+Punica granatum;Alberelli;;;0;missing
+Citrus limon;Alberelli;;;0;missing
+Citrus sinensis;Alberelli;;;0;missing
+Prunus dulcis;Alberelli;;;0;missing
+Prunus armeniaca;Alberelli;;;0;missing
+Prunus persica;Alberelli;;;0;missing
+Prunus avium;Alberelli;;;0;missing
+Prunus cerasus;Alberelli;;;0;missing
+Malus domestica;Alberelli;;;0;missing
+Pyrus communis;Alberelli;;;0;missing
+Cydonia oblonga;Alberelli;;;0;missing
+Juglans regia;Alberelli;;;0;missing
+Castanea sativa;Alberelli;;;0;missing
+Corylus avellana;Alberelli;;;0;missing
+Pistacia vera;Alberelli;;;0;missing
+Eriobotrya japonica;Alberelli;;;0;missing
+Ziziphus jujuba;Alberelli;;;0;missing
+Diospyros kaki;Alberelli;;;0;missing
+Morus alba;Alberelli;;;0;missing
+Morus nigra;Alberelli;;;0;missing
+Opuntia ficus-indica;Arbusti e fioriture;;;0;missing
+Vitex agnus-castus;Arbusti e fioriture;;;0;missing
+Cercis siliquastrum;Alberelli;;;0;missing
+Acer palmatum;Alberelli;;;0;missing
+Magnolia grandiflora;Alberelli;;;0;missing

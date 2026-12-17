@@ -321,15 +321,15 @@ const plantGroups = [
     category: "Karesansui",
     page: 4,
     names: [
-      "juniperus horizontalis"
+      "Juniperus horizontalis"
     ]
   },
   {
     category: "Karesansui",
     page: 5,
     names: [
-      "juniperus communis",
-      "juniperus chinensis",
+      "Juniperus communis",
+      "Juniperus chinensis",
       "Juniperus chinensis blu alps",
       "Juniperus squamoso blue star",
       "Juniperus blue carpet",
@@ -350,7 +350,11 @@ const plantGroups = [
     page: "",
     names: [
       "Red robin",
-      "Viburnum Tinus"
+      "Viburnum Tinus",
+      "Yucca aloifolia",
+      "Nerium oleander",
+      "Opuntia ficus-indica",
+      "Vitex agnus-castus"
     ]
   },
   {
@@ -439,7 +443,50 @@ const plantGroups = [
       "Pinus coulteri",
       "Pinus densiflora",
       "Pinus ponderosa",
-      "Ceratonia Siliqua"
+      "Ceratonia Siliqua",
+      "Acacia dealbata",
+      "Acacia retinodes",
+      "Celtis tournefortii",
+      "Juniperus drupacea",
+      "Juniperus oxycedrus",
+      "Liquidambar orientalis",
+      "Melia azederach",
+      "Pistacia atlantica",
+      "Pistacia terebinthus",
+      "Pyrus persica",
+      "Pyrus syriaca",
+      "Quercus ilex",
+      "Quercus ilex ballota",
+      "Quercus suber",
+      "Quercus suber occidentalis",
+      "Tamarix africana",
+      "Tamarix canariensis",
+      "Prunus serrulata",
+      "Prunus mume",
+      "Ficus carica",
+      "Punica granatum",
+      "Citrus limon",
+      "Citrus sinensis",
+      "Prunus dulcis",
+      "Prunus armeniaca",
+      "Prunus persica",
+      "Prunus avium",
+      "Prunus cerasus",
+      "Malus domestica",
+      "Pyrus communis",
+      "Cydonia oblonga",
+      "Juglans regia",
+      "Castanea sativa",
+      "Corylus avellana",
+      "Pistacia vera",
+      "Eriobotrya japonica",
+      "Ziziphus jujuba",
+      "Diospyros kaki",
+      "Morus alba",
+      "Morus nigra",
+      "Cercis siliquastrum",
+      "Acer palmatum",
+      "Magnolia grandiflora"
     ]
   }
 ];
@@ -603,9 +650,9 @@ const plantPhotos = {
   "ammophila arenaria": "catalogo-piante-foto/ammophilia_arenaria.png",
   "Salix babylonica": "catalogo-piante-foto/salix babylonica.png",
   "Schinus molle": "catalogo-piante-foto/schinus molle.png",
-  "juniperus horizontalis": "catalogo-piante-foto/juniperus horizontalis.png",
-  "juniperus communis": "catalogo-piante-foto/juniperus communis.png",
-  "juniperus chinensis": "catalogo-piante-foto/juniperus chinensis.png",
+  "Juniperus horizontalis": "catalogo-piante-foto/juniperus horizontalis.png",
+  "Juniperus communis": "catalogo-piante-foto/juniperus communis.png",
+  "Juniperus chinensis": "catalogo-piante-foto/juniperus chinensis.png",
   "Juniperus chinensis blu alps": "catalogo-piante-foto/Juniperus chinensis blu alps.png",
   "Juniperus squamoso blue star": "catalogo-piante-foto/juniperus squamata blue star.png",
   "Juniperus blue carpet": "catalogo-piante-foto/juniperus squamata blue carpet.png",
