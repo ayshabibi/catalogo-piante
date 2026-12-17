@@ -90,6 +90,12 @@
     "pianta": "Abies procera"
   },
   {
+    "file": "Acacia Dealbata.png",
+    "url": "catalogo-piante-foto/Acacia Dealbata.png",
+    "associata": true,
+    "pianta": "Acacia dealbata"
+  },
+  {
     "file": "Acacia brachybotrya.png",
     "url": "catalogo-piante-foto/Acacia brachybotrya.png",
     "associata": true,
@@ -408,10 +414,22 @@
     "pianta": "Carex Testacea"
   },
   {
+    "file": "Castanea-sativa.png",
+    "url": "catalogo-piante-foto/Castanea-sativa.png",
+    "associata": true,
+    "pianta": "Castanea sativa"
+  },
+  {
     "file": "Centaurea cineraria.png",
     "url": "catalogo-piante-foto/Centaurea cineraria.png",
     "associata": true,
     "pianta": "Centaurea cineraria"
+  },
+  {
+    "file": "Cercis-siliquastrum.png",
+    "url": "catalogo-piante-foto/Cercis-siliquastrum.png",
+    "associata": true,
+    "pianta": "Cercis siliquastrum"
   },
   {
     "file": "Chamaerops-humilis.png",
@@ -594,6 +612,12 @@
     "pianta": ""
   },
   {
+    "file": "FICUS-CARICA.png",
+    "url": "catalogo-piante-foto/FICUS-CARICA.png",
+    "associata": true,
+    "pianta": "Ficus carica"
+  },
+  {
     "file": "Festa glauca Ucthe.png",
     "url": "catalogo-piante-foto/Festa glauca Ucthe.png",
     "associata": true,
@@ -714,6 +738,12 @@
     "pianta": "Juniperus chinensis blu alps"
   },
   {
+    "file": "Juniperus oxycedrus.png",
+    "url": "catalogo-piante-foto/Juniperus oxycedrus.png",
+    "associata": true,
+    "pianta": "Juniperus oxycedrus"
+  },
+  {
     "file": "Lagerstroemia speciosa.png",
     "url": "catalogo-piante-foto/Lagerstroemia speciosa.png",
     "associata": true,
@@ -736,6 +766,18 @@
     "url": "catalogo-piante-foto/Lonicera-caprifolium.png",
     "associata": true,
     "pianta": "Lonicera caprifolium"
+  },
+  {
+    "file": "Malus-domestica.png",
+    "url": "catalogo-piante-foto/Malus-domestica.png",
+    "associata": true,
+    "pianta": "Malus domestica"
+  },
+  {
+    "file": "Melia azedarach.png",
+    "url": "catalogo-piante-foto/Melia azedarach.png",
+    "associata": true,
+    "pianta": "Melia azederach"
   },
   {
     "file": "Melissa officinalis.png",
@@ -996,6 +1038,18 @@
     "pianta": "Ptilostemon chamapeuce"
   },
   {
+    "file": "Punica_granatum.png",
+    "url": "catalogo-piante-foto/Punica_granatum.png",
+    "associata": true,
+    "pianta": "Punica granatum"
+  },
+  {
+    "file": "Quercus-suber.png",
+    "url": "catalogo-piante-foto/Quercus-suber.png",
+    "associata": true,
+    "pianta": "Quercus suber"
+  },
+  {
     "file": "Retama monosperma .png",
     "url": "catalogo-piante-foto/Retama monosperma .png",
     "associata": true,
@@ -1212,6 +1266,12 @@
     "pianta": ""
   },
   {
+    "file": "Yucca-Aliofolia.png",
+    "url": "catalogo-piante-foto/Yucca-Aliofolia.png",
+    "associata": false,
+    "pianta": ""
+  },
+  {
     "file": "abides-alba.png",
     "url": "catalogo-piante-foto/abides-alba.png",
     "associata": true,
@@ -1306,6 +1366,18 @@
     "url": "catalogo-piante-foto/abies_veitchii.png",
     "associata": true,
     "pianta": "Abies veitchii"
+  },
+  {
+    "file": "acacia retinodes.png",
+    "url": "catalogo-piante-foto/acacia retinodes.png",
+    "associata": true,
+    "pianta": "Acacia retinodes"
+  },
+  {
+    "file": "acer palmatum.png",
+    "url": "catalogo-piante-foto/acer palmatum.png",
+    "associata": true,
+    "pianta": "Acer palmatum"
   },
   {
     "file": "acero rosso giapponese.png",
@@ -1728,6 +1800,12 @@
     "pianta": ""
   },
   {
+    "file": "celtis tournefortii.png",
+    "url": "catalogo-piante-foto/celtis tournefortii.png",
+    "associata": true,
+    "pianta": "Celtis tournefortii"
+  },
+  {
     "file": "cerastium tomentosum.png",
     "url": "catalogo-piante-foto/cerastium tomentosum.png",
     "associata": false,
@@ -1836,6 +1914,18 @@
     "pianta": ""
   },
   {
+    "file": "citrus sinensis.png",
+    "url": "catalogo-piante-foto/citrus sinensis.png",
+    "associata": true,
+    "pianta": "Citrus sinensis"
+  },
+  {
+    "file": "citrus-limon.png",
+    "url": "catalogo-piante-foto/citrus-limon.png",
+    "associata": true,
+    "pianta": "Citrus limon"
+  },
+  {
     "file": "come realizzare un prato inglese a foglie fini calpestabile l.png",
     "url": "catalogo-piante-foto/come realizzare un prato inglese a foglie fini calpestabile l.png",
     "associata": false,
@@ -1876,6 +1966,12 @@
     "url": "catalogo-piante-foto/cortederia selloana.png",
     "associata": true,
     "pianta": "cortederia selloana"
+  },
+  {
+    "file": "corylus-avellana.png",
+    "url": "catalogo-piante-foto/corylus-avellana.png",
+    "associata": true,
+    "pianta": "Corylus avellana"
   },
   {
     "file": "cupressus macrocarpa goldcrest.png",
@@ -1938,6 +2034,12 @@
     "pianta": "Cyathea cooperi"
   },
   {
+    "file": "cydonia-oblonga.png",
+    "url": "catalogo-piante-foto/cydonia-oblonga.png",
+    "associata": true,
+    "pianta": "Cydonia oblonga"
+  },
+  {
     "file": "delosperma cooperi 2.png",
     "url": "catalogo-piante-foto/delosperma cooperi 2.png",
     "associata": false,
@@ -1986,6 +2088,12 @@
     "pianta": ""
   },
   {
+    "file": "diospyros-kaki.png",
+    "url": "catalogo-piante-foto/diospyros-kaki.png",
+    "associata": true,
+    "pianta": "Diospyros kaki"
+  },
+  {
     "file": "dwarf yucca.png",
     "url": "catalogo-piante-foto/dwarf yucca.png",
     "associata": true,
@@ -1996,6 +2104,12 @@
     "url": "catalogo-piante-foto/eragrostis spectabilis.png",
     "associata": false,
     "pianta": ""
+  },
+  {
+    "file": "eriobotrya-japonica.png",
+    "url": "catalogo-piante-foto/eriobotrya-japonica.png",
+    "associata": true,
+    "pianta": "Eriobotrya japonica"
   },
   {
     "file": "erysimum bowles mauve.png",
@@ -2202,6 +2316,18 @@
     "pianta": ""
   },
   {
+    "file": "juglans-regia.png",
+    "url": "catalogo-piante-foto/juglans-regia.png",
+    "associata": true,
+    "pianta": "Juglans regia"
+  },
+  {
+    "file": "juniper drupacea toros.png",
+    "url": "catalogo-piante-foto/juniper drupacea toros.png",
+    "associata": true,
+    "pianta": "Juniperus drupacea"
+  },
+  {
     "file": "juniperus chinensis.png",
     "url": "catalogo-piante-foto/juniperus chinensis.png",
     "associata": true,
@@ -2280,6 +2406,12 @@
     "pianta": "Lippia citrodora (CITRONELLA, VERBENA)"
   },
   {
+    "file": "liquidambar_orientalis.png",
+    "url": "catalogo-piante-foto/liquidambar_orientalis.png",
+    "associata": true,
+    "pianta": "Liquidambar orientalis"
+  },
+  {
     "file": "liriope muscari bigblue.png",
     "url": "catalogo-piante-foto/liriope muscari bigblue.png",
     "associata": false,
@@ -2290,6 +2422,12 @@
     "url": "catalogo-piante-foto/lunaria annuaria.png",
     "associata": true,
     "pianta": "LUNARIA ANNUA"
+  },
+  {
+    "file": "magnolia-grandiflora.png",
+    "url": "catalogo-piante-foto/magnolia-grandiflora.png",
+    "associata": true,
+    "pianta": "Magnolia grandiflora"
   },
   {
     "file": "matteuccia struthiopteris 01.png",
@@ -2424,6 +2562,18 @@
     "pianta": "miscanthus zebrato"
   },
   {
+    "file": "morus-alba.png",
+    "url": "catalogo-piante-foto/morus-alba.png",
+    "associata": true,
+    "pianta": "Morus alba"
+  },
+  {
+    "file": "morus_nigra.png",
+    "url": "catalogo-piante-foto/morus_nigra.png",
+    "associata": true,
+    "pianta": "Morus nigra"
+  },
+  {
     "file": "muhlenbergia capillaris 2.png",
     "url": "catalogo-piante-foto/muhlenbergia capillaris 2.png",
     "associata": false,
@@ -2448,6 +2598,12 @@
     "pianta": "myrtus communis ssp tarentina"
   },
   {
+    "file": "nerium oleander .png",
+    "url": "catalogo-piante-foto/nerium oleander .png",
+    "associata": true,
+    "pianta": "Nerium oleander"
+  },
+  {
     "file": "oip 2.png",
     "url": "catalogo-piante-foto/oip 2.png",
     "associata": false,
@@ -2456,6 +2612,18 @@
   {
     "file": "oip.png",
     "url": "catalogo-piante-foto/oip.png",
+    "associata": false,
+    "pianta": ""
+  },
+  {
+    "file": "opuntia ficus indica.png",
+    "url": "catalogo-piante-foto/opuntia ficus indica.png",
+    "associata": true,
+    "pianta": "Opuntia ficus-indica"
+  },
+  {
+    "file": "oriental-sweetgum-liquidambar-orientalis-tree-in-flower-and-fruit-rare-turkish-greek-endemic-source-of-turkish-sweetgum-oil.png",
+    "url": "catalogo-piante-foto/oriental-sweetgum-liquidambar-orientalis-tree-in-flower-and-fruit-rare-turkish-greek-endemic-source-of-turkish-sweetgum-oil.png",
     "associata": false,
     "pianta": ""
   },
@@ -2772,6 +2940,24 @@
     "pianta": "Pinus taeda"
   },
   {
+    "file": "pistacia atlantica.png",
+    "url": "catalogo-piante-foto/pistacia atlantica.png",
+    "associata": true,
+    "pianta": "Pistacia atlantica"
+  },
+  {
+    "file": "pistacia terebinthus.png",
+    "url": "catalogo-piante-foto/pistacia terebinthus.png",
+    "associata": true,
+    "pianta": "Pistacia terebinthus"
+  },
+  {
+    "file": "pistacia vera.png",
+    "url": "catalogo-piante-foto/pistacia vera.png",
+    "associata": true,
+    "pianta": "Pistacia vera"
+  },
+  {
     "file": "pittosforo.png",
     "url": "catalogo-piante-foto/pittosforo.png",
     "associata": false,
@@ -2832,10 +3018,88 @@
     "pianta": ""
   },
   {
+    "file": "prunus armeniaca.png",
+    "url": "catalogo-piante-foto/prunus armeniaca.png",
+    "associata": true,
+    "pianta": "Prunus armeniaca"
+  },
+  {
+    "file": "prunus cerasus.png",
+    "url": "catalogo-piante-foto/prunus cerasus.png",
+    "associata": true,
+    "pianta": "Prunus cerasus"
+  },
+  {
+    "file": "prunus mume.png",
+    "url": "catalogo-piante-foto/prunus mume.png",
+    "associata": true,
+    "pianta": "Prunus mume"
+  },
+  {
+    "file": "prunus persica.png",
+    "url": "catalogo-piante-foto/prunus persica.png",
+    "associata": true,
+    "pianta": "Prunus persica"
+  },
+  {
+    "file": "prunus serrulata kanzan.png",
+    "url": "catalogo-piante-foto/prunus serrulata kanzan.png",
+    "associata": true,
+    "pianta": "Prunus serrulata"
+  },
+  {
+    "file": "prunus-avium.png",
+    "url": "catalogo-piante-foto/prunus-avium.png",
+    "associata": true,
+    "pianta": "Prunus avium"
+  },
+  {
+    "file": "prunus-dulcis.png",
+    "url": "catalogo-piante-foto/prunus-dulcis.png",
+    "associata": true,
+    "pianta": "Prunus dulcis"
+  },
+  {
     "file": "purple-queen-bougainvillea.png",
     "url": "catalogo-piante-foto/purple-queen-bougainvillea.png",
     "associata": true,
     "pianta": "Bougainvillea purple"
+  },
+  {
+    "file": "pyrus communis.png",
+    "url": "catalogo-piante-foto/pyrus communis.png",
+    "associata": true,
+    "pianta": "Pyrus communis"
+  },
+  {
+    "file": "pyrus persica.png",
+    "url": "catalogo-piante-foto/pyrus persica.png",
+    "associata": true,
+    "pianta": "Pyrus persica"
+  },
+  {
+    "file": "pyrus syriaca.png",
+    "url": "catalogo-piante-foto/pyrus syriaca.png",
+    "associata": true,
+    "pianta": "Pyrus syriaca"
+  },
+  {
+    "file": "quercus ilex.png",
+    "url": "catalogo-piante-foto/quercus ilex.png",
+    "associata": true,
+    "pianta": "Quercus ilex"
+  },
+  {
+    "file": "quercus-ilex-subs-ballota.png",
+    "url": "catalogo-piante-foto/quercus-ilex-subs-ballota.png",
+    "associata": true,
+    "pianta": "Quercus ilex ballota"
+  },
+  {
+    "file": "quercus-suber-var-occidentalis.png",
+    "url": "catalogo-piante-foto/quercus-suber-var-occidentalis.png",
+    "associata": true,
+    "pianta": "Quercus suber occidentalis"
   },
   {
     "file": "red robin.png",
@@ -3042,6 +3306,18 @@
     "pianta": ""
   },
   {
+    "file": "tamarix-africana.png",
+    "url": "catalogo-piante-foto/tamarix-africana.png",
+    "associata": true,
+    "pianta": "Tamarix africana"
+  },
+  {
+    "file": "tamarix_canariensis.png",
+    "url": "catalogo-piante-foto/tamarix_canariensis.png",
+    "associata": true,
+    "pianta": "Tamarix canariensis"
+  },
+  {
     "file": "tarata pittosporum eugenioides.png",
     "url": "catalogo-piante-foto/tarata pittosporum eugenioides.png",
     "associata": false,
@@ -3138,9 +3414,27 @@
     "pianta": "Vinca Minor"
   },
   {
+    "file": "vitex agnus castus.png",
+    "url": "catalogo-piante-foto/vitex agnus castus.png",
+    "associata": true,
+    "pianta": "Vitex agnus-castus"
+  },
+  {
     "file": "yucca filamentosa.png",
     "url": "catalogo-piante-foto/yucca filamentosa.png",
     "associata": true,
     "pianta": "Yucca filamentosa"
+  },
+  {
+    "file": "yucca-aloifolia-variegata.png",
+    "url": "catalogo-piante-foto/yucca-aloifolia-variegata.png",
+    "associata": true,
+    "pianta": "Yucca aloifolia"
+  },
+  {
+    "file": "ziziphus jujuba.png",
+    "url": "catalogo-piante-foto/ziziphus jujuba.png",
+    "associata": true,
+    "pianta": "Ziziphus jujuba"
   }
 ]

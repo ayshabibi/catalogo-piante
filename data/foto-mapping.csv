@@ -343,53 +343,53 @@ Pinus coulteri;Alberelli;;pinus coulteri __.png;100;matched
 Pinus densiflora;Alberelli;;Pinus-Densiflora-.png;100;matched
 Pinus ponderosa;Alberelli;;ponderosa-pine.png;90;matched
 Ceratonia Siliqua;Alberelli;;CERATONIA-SILIQUA.png;100;matched
-Viburnum Tinus;Arbusti e fioriture;;viburnum tinus.png;100;matched;
-Agave Victoriae Reginae;Graminacee e struttura;;Agave-Victoriae-Reginae.png;100;matched;
+Viburnum Tinus;Arbusti e fioriture;;viburnum tinus.png;100;matched
+Agave Victoriae Reginae;Graminacee e struttura;;Agave-Victoriae-Reginae.png;100;matched
 Agave attenuata Salm-Dyck;Graminacee e struttura;;Agave attenuata Salm-Dyck LC.png;;
-Acacia dealbata;Alberelli;;;0;missing
-Acacia retinodes;Alberelli;;;0;missing
-Celtis tournefortii;Alberelli;;;0;missing
-Juniperus drupacea;Alberelli;;;0;missing
-Juniperus oxycedrus;Alberelli;;;0;missing
-Liquidambar orientalis;Alberelli;;;0;missing
-Melia azederach;Alberelli;;;0;missing
-Pistacia atlantica;Alberelli;;;0;missing
-Pistacia terebinthus;Alberelli;;;0;missing
-Pyrus persica;Alberelli;;;0;missing
-Pyrus syriaca;Alberelli;;;0;missing
-Quercus ilex;Alberelli;;;0;missing
-Quercus ilex ballota;Alberelli;;;0;missing
-Quercus suber;Alberelli;;;0;missing
-Quercus suber occidentalis;Alberelli;;;0;missing
-Tamarix africana;Alberelli;;;0;missing
-Tamarix canariensis;Alberelli;;;0;missing
-Yucca aloifolia;Arbusti e fioriture;;;0;missing
-Nerium oleander;Arbusti e fioriture;;;0;missing
-Prunus serrulata;Alberelli;;;0;missing
-Prunus mume;Alberelli;;;0;missing
-Ficus carica;Alberelli;;;0;missing
-Punica granatum;Alberelli;;;0;missing
-Citrus limon;Alberelli;;;0;missing
-Citrus sinensis;Alberelli;;;0;missing
-Prunus dulcis;Alberelli;;;0;missing
-Prunus armeniaca;Alberelli;;;0;missing
-Prunus persica;Alberelli;;;0;missing
-Prunus avium;Alberelli;;;0;missing
-Prunus cerasus;Alberelli;;;0;missing
-Malus domestica;Alberelli;;;0;missing
-Pyrus communis;Alberelli;;;0;missing
-Cydonia oblonga;Alberelli;;;0;missing
-Juglans regia;Alberelli;;;0;missing
-Castanea sativa;Alberelli;;;0;missing
-Corylus avellana;Alberelli;;;0;missing
-Pistacia vera;Alberelli;;;0;missing
-Eriobotrya japonica;Alberelli;;;0;missing
-Ziziphus jujuba;Alberelli;;;0;missing
-Diospyros kaki;Alberelli;;;0;missing
-Morus alba;Alberelli;;;0;missing
-Morus nigra;Alberelli;;;0;missing
-Opuntia ficus-indica;Arbusti e fioriture;;;0;missing
-Vitex agnus-castus;Arbusti e fioriture;;;0;missing
-Cercis siliquastrum;Alberelli;;;0;missing
-Acer palmatum;Alberelli;;;0;missing
-Magnolia grandiflora;Alberelli;;;0;missing
+Acacia dealbata;Alberelli;4;Acacia Dealbata.png;100;matched
+Acacia retinodes;Alberelli;4;acacia retinodes.png;100;matched
+Celtis tournefortii;Alberelli;4;celtis tournefortii.png;100;matched
+Juniperus drupacea;Alberelli;4;juniper drupacea toros.png;100;matched
+Juniperus oxycedrus;Alberelli;4;Juniperus oxycedrus.png;100;matched
+Liquidambar orientalis;Alberelli;4;liquidambar_orientalis.png;100;matched
+Melia azederach;Alberelli;4;Melia azedarach.png;100;matched
+Pistacia atlantica;Alberelli;4;pistacia atlantica.png;100;matched
+Pistacia terebinthus;Alberelli;4;pistacia terebinthus.png;100;matched
+Pyrus persica;Alberelli;4;pyrus persica.png;100;matched
+Pyrus syriaca;Alberelli;4;pyrus syriaca.png;100;matched
+Quercus ilex;Alberelli;4;quercus ilex.png;100;matched
+Quercus ilex ballota;Alberelli;4;quercus-ilex-subs-ballota.png;100;matched
+Quercus suber;Alberelli;4;Quercus-suber.png;100;matched
+Quercus suber occidentalis;Alberelli;4;quercus-suber-var-occidentalis.png;100;matched
+Tamarix africana;Alberelli;4;tamarix-africana.png;100;matched
+Tamarix canariensis;Alberelli;4;tamarix_canariensis.png;100;matched
+Yucca aloifolia;Arbusti e fioriture;4;yucca-aloifolia-variegata.png;100;matched
+Nerium oleander;Arbusti e fioriture;4;nerium oleander .png;100;matched
+Prunus serrulata;Alberelli;4;prunus serrulata kanzan.png;100;matched
+Prunus mume;Alberelli;4;prunus mume.png;100;matched
+Ficus carica;Alberelli;4;FICUS-CARICA.png;100;matched
+Punica granatum;Alberelli;4;Punica_granatum.png;100;matched
+Citrus limon;Alberelli;4;citrus-limon.png;100;matched
+Citrus sinensis;Alberelli;4;citrus sinensis.png;100;matched
+Prunus dulcis;Alberelli;4;prunus-dulcis.png;100;matched
+Prunus armeniaca;Alberelli;4;prunus armeniaca.png;100;matched
+Prunus persica;Alberelli;4;prunus persica.png;100;matched
+Prunus avium;Alberelli;4;prunus-avium.png;100;matched
+Prunus cerasus;Alberelli;4;prunus cerasus.png;100;matched
+Malus domestica;Alberelli;4;Malus-domestica.png;100;matched
+Pyrus communis;Alberelli;4;pyrus communis.png;100;matched
+Cydonia oblonga;Alberelli;4;cydonia-oblonga.png;100;matched
+Juglans regia;Alberelli;4;juglans-regia.png;100;matched
+Castanea sativa;Alberelli;4;Castanea-sativa.png;100;matched
+Corylus avellana;Alberelli;4;corylus-avellana.png;100;matched
+Pistacia vera;Alberelli;4;pistacia vera.png;100;matched
+Eriobotrya japonica;Alberelli;4;eriobotrya-japonica.png;100;matched
+Ziziphus jujuba;Alberelli;4;ziziphus jujuba.png;100;matched
+Diospyros kaki;Alberelli;4;diospyros-kaki.png;100;matched
+Morus alba;Alberelli;4;morus-alba.png;100;matched
+Morus nigra;Alberelli;4;morus_nigra.png;100;matched
+Opuntia ficus-indica;Arbusti e fioriture;4;opuntia ficus indica.png;100;matched
+Vitex agnus-castus;Arbusti e fioriture;4;vitex agnus castus.png;100;matched
+Cercis siliquastrum;Alberelli;4;Cercis-siliquastrum.png;100;matched
+Acer palmatum;Alberelli;4;acer palmatum.png;100;matched
+Magnolia grandiflora;Alberelli;4;magnolia-grandiflora.png;100;matched
